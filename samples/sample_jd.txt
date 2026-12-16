@@ -1,0 +1,22 @@
+NLP Engineer (Entry Level)
+
+About us
+We build document intelligence products for financial services and offer great perks.
+
+Responsibilities
+- Build and fine-tune transformer models for text classification and named entity recognition.
+- Develop retrieval-augmented generation pipelines using LLMs and vector databases.
+- Deploy models as REST APIs with FastAPI and Docker, and monitor them in production.
+- Design evaluation datasets and report precision, recall and F1.
+
+Requirements
+- Strong Python and PyTorch skills.
+- Experience with Hugging Face Transformers and spaCy.
+- Solid understanding of machine learning fundamentals and SQL.
+
+Nice to have
+- Experience with AWS and Kubernetes.
+- Familiarity with LangChain or LlamaIndex is a plus.
+
+Benefits
+- Flexible hours and learning budget.

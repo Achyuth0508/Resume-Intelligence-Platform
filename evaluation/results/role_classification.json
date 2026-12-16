@@ -1,0 +1,454 @@
+{
+  "train": {
+    "file": "roles_synthetic.jsonl",
+    "size": 420,
+    "note": "template-generated synthetic data"
+  },
+  "test": {
+    "files": [
+      "roles_heldout.jsonl",
+      "matching_eval.json (resumes)"
+    ],
+    "size": 49,
+    "note": "hand-written, never used for training or model selection"
+  },
+  "max_tfidf_cosine_test_to_train": 0.4083,
+  "labels": [
+    "AI/ML Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "NLP Engineer",
+    "Backend Developer",
+    "Full Stack Developer",
+    "Software Development Engineer"
+  ],
+  "results": {
+    "tfidf_nb": {
+      "description": "TF-IDF (1-2 grams) + Complement Naive Bayes (baseline)",
+      "cv_synthetic": {
+        "accuracy": {
+          "mean": 0.9976,
+          "std": 0.0048
+        },
+        "macro_precision": {
+          "mean": 0.9978,
+          "std": 0.0044
+        },
+        "macro_recall": {
+          "mean": 0.9976,
+          "std": 0.0048
+        },
+        "macro_f1": {
+          "mean": 0.9976,
+          "std": 0.0048
+        }
+      },
+      "heldout_handwritten": {
+        "accuracy": 0.9796,
+        "macro_precision": 0.9821,
+        "macro_recall": 0.9796,
+        "macro_f1": 0.9795,
+        "accuracy_95ci": [
+          0.9388,
+          1.0
+        ]
+      },
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          6
+        ]
+      ],
+      "errors": [
+        {
+          "true": "Software Development Engineer",
+          "predicted": "Backend Developer",
+          "text": "Implemented a Raft consensus prototype and a key-value store in Go for a distributed systems course; wrote a compiler fr"
+        }
+      ]
+    },
+    "tfidf_logreg": {
+      "description": "TF-IDF (1-2 grams) + Logistic Regression (served model)",
+      "cv_synthetic": {
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "macro_precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "macro_recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "macro_f1": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "heldout_handwritten": {
+        "accuracy": 0.9592,
+        "macro_precision": 0.9683,
+        "macro_recall": 0.9592,
+        "macro_f1": 0.9602,
+        "accuracy_95ci": [
+          0.898,
+          1.0
+        ]
+      },
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          6
+        ]
+      ],
+      "errors": [
+        {
+          "true": "Full Stack Developer",
+          "predicted": "Backend Developer",
+          "text": "Built an event ticketing platform end to end: Angular frontend, Spring Boot API, MySQL, QR code tickets and email confir"
+        },
+        {
+          "true": "Software Development Engineer",
+          "predicted": "Backend Developer",
+          "text": "Implemented a Raft consensus prototype and a key-value store in Go for a distributed systems course; wrote a compiler fr"
+        }
+      ]
+    },
+    "tfidf_svm": {
+      "description": "TF-IDF (1-2 grams) + Linear SVM (Platt-calibrated)",
+      "cv_synthetic": {
+        "accuracy": {
+          "mean": 0.9976,
+          "std": 0.0048
+        },
+        "macro_precision": {
+          "mean": 0.9978,
+          "std": 0.0044
+        },
+        "macro_recall": {
+          "mean": 0.9976,
+          "std": 0.0048
+        },
+        "macro_f1": {
+          "mean": 0.9976,
+          "std": 0.0048
+        }
+      },
+      "heldout_handwritten": {
+        "accuracy": 0.9592,
+        "macro_precision": 0.9683,
+        "macro_recall": 0.9592,
+        "macro_f1": 0.9602,
+        "accuracy_95ci": [
+          0.898,
+          1.0
+        ]
+      },
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          6
+        ]
+      ],
+      "errors": [
+        {
+          "true": "Full Stack Developer",
+          "predicted": "Backend Developer",
+          "text": "Built an event ticketing platform end to end: Angular frontend, Spring Boot API, MySQL, QR code tickets and email confir"
+        },
+        {
+          "true": "Software Development Engineer",
+          "predicted": "Backend Developer",
+          "text": "Implemented a Raft consensus prototype and a key-value store in Go for a distributed systems course; wrote a compiler fr"
+        }
+      ]
+    },
+    "embed_logreg": {
+      "description": "MiniLM sentence embedding + Logistic Regression",
+      "cv_synthetic": {
+        "accuracy": {
+          "mean": 0.9952,
+          "std": 0.0095
+        },
+        "macro_precision": {
+          "mean": 0.9956,
+          "std": 0.0088
+        },
+        "macro_recall": {
+          "mean": 0.9952,
+          "std": 0.0095
+        },
+        "macro_f1": {
+          "mean": 0.9952,
+          "std": 0.0096
+        }
+      },
+      "heldout_handwritten": {
+        "accuracy": 0.9592,
+        "macro_precision": 0.9643,
+        "macro_recall": 0.9592,
+        "macro_f1": 0.959,
+        "accuracy_95ci": [
+          0.898,
+          1.0
+        ]
+      },
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "errors": [
+        {
+          "true": "AI/ML Engineer",
+          "predicted": "NLP Engineer",
+          "text": "Built a document Q&A assistant for my college using an open-source LLM, a FAISS index and a FastAPI backend; evaluated r"
+        },
+        {
+          "true": "Full Stack Developer",
+          "predicted": "Backend Developer",
+          "text": "Built an event ticketing platform end to end: Angular frontend, Spring Boot API, MySQL, QR code tickets and email confir"
+        }
+      ]
+    }
+  }
+}

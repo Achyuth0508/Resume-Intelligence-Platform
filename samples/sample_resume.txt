@@ -1,0 +1,35 @@
+Alex Doe
+alex.doe@example.com | +91 98765 43210 | github.com/alexdoe-example
+
+SUMMARY
+Final-year computer science student interested in applied machine learning and NLP systems.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Example Institute of Technology, 2022 - 2026
+CGPA: 8.4/10
+
+TECHNICAL SKILLS
+Languages: Python, SQL, C++, JavaScript
+ML/NLP: PyTorch, scikit-learn, Hugging Face, spaCy, sentence-transformers, pandas, NumPy
+Tools: Docker, Git, FastAPI, Linux, MLflow, Tableau, Kubernetes
+
+EXPERIENCE
+Machine Learning Intern, Example Analytics Pvt Ltd (May 2025 - Jul 2025)
+• Fine-tuned a DistilBERT model with Hugging Face to classify 40k support tickets into 12 categories, raising macro F1 from 0.71 to 0.84.
+• Built a FastAPI inference service packaged with Docker that serves predictions with 45 ms median latency.
+• Worked on data cleaning scripts for the analytics team.
+
+PROJECTS
+Semantic Resume Search
+• Built a semantic search engine over 2,000 resumes using sentence-transformers embeddings and a FAISS vector index.
+• Evaluated retrieval with recall@10 against 150 hand-labelled queries and improved it by 18% using section-level chunking.
+
+Movie Review Sentiment Classifier
+• Trained TF-IDF + logistic regression and LSTM models in PyTorch on 50k IMDB reviews; compared them with cross-validation.
+• Responsible for the web demo.
+
+Expense Tracker
+• Helped with a React frontend for tracking expenses.
+
+ACHIEVEMENTS
+• Top 5% in a national NLP hackathon among 1,200 participants.
