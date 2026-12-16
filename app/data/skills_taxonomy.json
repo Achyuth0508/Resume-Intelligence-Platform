@@ -1,0 +1,1358 @@
+{
+ "version": 1,
+ "categories": {
+  "languages": "Programming languages",
+  "ml": "Machine learning concepts and methods",
+  "deep_learning": "Deep learning frameworks and architectures",
+  "nlp": "Natural language processing",
+  "genai": "LLMs and generative AI",
+  "cv": "Computer vision",
+  "data": "Data science and analytics tools",
+  "databases": "Databases and data stores",
+  "cloud_devops": "Cloud, DevOps and infrastructure",
+  "mlops": "MLOps and model serving",
+  "web": "Web and application frameworks",
+  "cs_fundamentals": "Computer science fundamentals"
+ },
+ "skills": [
+  {
+   "name": "Python",
+   "category": "languages",
+   "aliases": [
+    "python3",
+    "py"
+   ]
+  },
+  {
+   "name": "Java",
+   "category": "languages",
+   "aliases": [],
+   "group": "jvm_language"
+  },
+  {
+   "name": "C++",
+   "category": "languages",
+   "aliases": [
+    "cpp",
+    "c plus plus"
+   ],
+   "group": "systems_language"
+  },
+  {
+   "name": "C",
+   "category": "languages",
+   "aliases": [],
+   "case_sensitive": true,
+   "skills_section_only": true,
+   "group": "systems_language"
+  },
+  {
+   "name": "C#",
+   "category": "languages",
+   "aliases": [
+    "csharp",
+    "c sharp"
+   ]
+  },
+  {
+   "name": "JavaScript",
+   "category": "languages",
+   "aliases": [
+    "js",
+    "es6",
+    "ecmascript"
+   ],
+   "group": "web_language"
+  },
+  {
+   "name": "TypeScript",
+   "category": "languages",
+   "aliases": [
+    "ts"
+   ],
+   "case_sensitive_aliases": true,
+   "group": "web_language",
+   "implies": [
+    "JavaScript"
+   ]
+  },
+  {
+   "name": "Go",
+   "category": "languages",
+   "aliases": [
+    "golang"
+   ],
+   "case_sensitive": true,
+   "group": "systems_language"
+  },
+  {
+   "name": "Rust",
+   "category": "languages",
+   "aliases": [],
+   "group": "systems_language"
+  },
+  {
+   "name": "R",
+   "category": "languages",
+   "aliases": [
+    "r programming",
+    "rstudio"
+   ],
+   "case_sensitive": true,
+   "skills_section_only": true
+  },
+  {
+   "name": "Scala",
+   "category": "languages",
+   "aliases": [],
+   "group": "jvm_language"
+  },
+  {
+   "name": "Kotlin",
+   "category": "languages",
+   "aliases": [],
+   "group": "jvm_language"
+  },
+  {
+   "name": "SQL",
+   "category": "languages",
+   "aliases": [
+    "structured query language"
+   ]
+  },
+  {
+   "name": "Bash",
+   "category": "languages",
+   "aliases": [
+    "shell scripting",
+    "shell script"
+   ]
+  },
+  {
+   "name": "MATLAB",
+   "category": "languages",
+   "aliases": []
+  },
+  {
+   "name": "Machine Learning",
+   "category": "ml",
+   "aliases": [
+    "ml",
+    "machine-learning"
+   ]
+  },
+  {
+   "name": "Supervised Learning",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "Unsupervised Learning",
+   "category": "ml",
+   "aliases": [
+    "clustering"
+   ]
+  },
+  {
+   "name": "Reinforcement Learning",
+   "category": "ml",
+   "aliases": [
+    "rl"
+   ],
+   "case_sensitive_aliases": true
+  },
+  {
+   "name": "Feature Engineering",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "Regression",
+   "category": "ml",
+   "aliases": [
+    "linear regression",
+    "regression analysis"
+   ]
+  },
+  {
+   "name": "Classification",
+   "category": "ml",
+   "aliases": [
+    "classifier",
+    "classifiers"
+   ]
+  },
+  {
+   "name": "Logistic Regression",
+   "category": "ml",
+   "aliases": [],
+   "group": "classical_ml",
+   "implies": [
+    "Machine Learning",
+    "Classification"
+   ]
+  },
+  {
+   "name": "Random Forest",
+   "category": "ml",
+   "aliases": [
+    "random forests"
+   ],
+   "group": "classical_ml",
+   "implies": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "name": "Gradient Boosting",
+   "category": "ml",
+   "aliases": [
+    "xgboost",
+    "lightgbm",
+    "catboost",
+    "gbm"
+   ],
+   "group": "classical_ml",
+   "implies": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "name": "SVM",
+   "category": "ml",
+   "aliases": [
+    "support vector machine",
+    "support vector machines"
+   ],
+   "group": "classical_ml",
+   "implies": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "name": "Model Evaluation",
+   "category": "ml",
+   "aliases": [
+    "cross-validation",
+    "cross validation",
+    "hyperparameter tuning",
+    "f1-score",
+    "f1 score",
+    "roc-auc",
+    "precision and recall"
+   ]
+  },
+  {
+   "name": "Recommender Systems",
+   "category": "ml",
+   "aliases": [
+    "recommendation system",
+    "recommendation systems",
+    "recommendation engine",
+    "collaborative filtering"
+   ]
+  },
+  {
+   "name": "Time Series",
+   "category": "ml",
+   "aliases": [
+    "time-series",
+    "forecasting",
+    "arima"
+   ]
+  },
+  {
+   "name": "Statistics",
+   "category": "ml",
+   "aliases": [
+    "statistical analysis",
+    "hypothesis testing",
+    "probability",
+    "a/b testing"
+   ]
+  },
+  {
+   "name": "Scikit-learn",
+   "category": "ml",
+   "aliases": [
+    "sklearn",
+    "scikit learn",
+    "scikit"
+   ],
+   "implies": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "name": "Deep Learning",
+   "category": "deep_learning",
+   "aliases": [
+    "dl",
+    "deep-learning",
+    "neural networks",
+    "neural network"
+   ]
+  },
+  {
+   "name": "PyTorch",
+   "category": "deep_learning",
+   "aliases": [
+    "torch"
+   ],
+   "group": "dl_framework",
+   "implies": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "name": "TensorFlow",
+   "category": "deep_learning",
+   "aliases": [
+    "tf",
+    "tensorflow2"
+   ],
+   "case_sensitive_aliases": true,
+   "group": "dl_framework",
+   "implies": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "name": "Keras",
+   "category": "deep_learning",
+   "aliases": [],
+   "group": "dl_framework",
+   "implies": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "name": "JAX",
+   "category": "deep_learning",
+   "aliases": [],
+   "case_sensitive": true,
+   "group": "dl_framework"
+  },
+  {
+   "name": "CNN",
+   "category": "deep_learning",
+   "aliases": [
+    "cnns",
+    "convolutional neural network",
+    "convolutional neural networks"
+   ],
+   "group": "cv_task",
+   "implies": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "name": "RNN",
+   "category": "deep_learning",
+   "aliases": [
+    "rnns",
+    "lstm",
+    "lstms",
+    "gru",
+    "recurrent neural network"
+   ],
+   "group": "sequence_models",
+   "implies": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "name": "Transformers",
+   "category": "deep_learning",
+   "aliases": [
+    "transformer",
+    "transformer models",
+    "attention mechanism",
+    "self-attention"
+   ],
+   "group": "sequence_models",
+   "implies": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "name": "CUDA",
+   "category": "deep_learning",
+   "aliases": []
+  },
+  {
+   "name": "ONNX",
+   "category": "deep_learning",
+   "aliases": [
+    "onnx runtime"
+   ]
+  },
+  {
+   "name": "NLP",
+   "category": "nlp",
+   "aliases": [
+    "natural language processing",
+    "text mining",
+    "text analytics"
+   ]
+  },
+  {
+   "name": "Hugging Face",
+   "category": "nlp",
+   "aliases": [
+    "huggingface",
+    "hugging face transformers",
+    "hf transformers"
+   ],
+   "group": "nlp_library",
+   "implies": [
+    "Transformers"
+   ]
+  },
+  {
+   "name": "spaCy",
+   "category": "nlp",
+   "aliases": [
+    "spacy"
+   ],
+   "group": "nlp_library",
+   "implies": [
+    "NLP"
+   ]
+  },
+  {
+   "name": "NLTK",
+   "category": "nlp",
+   "aliases": [],
+   "group": "nlp_library",
+   "implies": [
+    "NLP"
+   ]
+  },
+  {
+   "name": "BERT",
+   "category": "nlp",
+   "aliases": [
+    "roberta",
+    "distilbert"
+   ],
+   "implies": [
+    "Transformers",
+    "NLP"
+   ]
+  },
+  {
+   "name": "Named Entity Recognition",
+   "category": "nlp",
+   "aliases": [
+    "ner"
+   ],
+   "case_sensitive_aliases": true,
+   "group": "nlp_task",
+   "implies": [
+    "NLP"
+   ]
+  },
+  {
+   "name": "Sentiment Analysis",
+   "category": "nlp",
+   "aliases": [
+    "sentiment classification",
+    "opinion mining",
+    "sentiment classifier",
+    "sentiment classification model"
+   ],
+   "group": "nlp_task",
+   "implies": [
+    "NLP",
+    "Text Classification"
+   ]
+  },
+  {
+   "name": "Text Classification",
+   "category": "nlp",
+   "aliases": [
+    "document classification",
+    "intent classification",
+    "text classifier",
+    "ticket classification",
+    "document classifier"
+   ],
+   "group": "nlp_task",
+   "implies": [
+    "NLP"
+   ]
+  },
+  {
+   "name": "Text Summarization",
+   "category": "nlp",
+   "aliases": [
+    "summarization",
+    "abstractive summarization"
+   ],
+   "group": "nlp_task",
+   "implies": [
+    "NLP"
+   ]
+  },
+  {
+   "name": "Question Answering",
+   "category": "nlp",
+   "aliases": [
+    "qa system",
+    "question-answering"
+   ],
+   "group": "nlp_task",
+   "implies": [
+    "NLP"
+   ]
+  },
+  {
+   "name": "Machine Translation",
+   "category": "nlp",
+   "aliases": [],
+   "group": "nlp_task",
+   "implies": [
+    "NLP"
+   ]
+  },
+  {
+   "name": "Embeddings",
+   "category": "nlp",
+   "aliases": [
+    "word embeddings",
+    "sentence embeddings",
+    "word2vec",
+    "glove",
+    "sentence-transformers",
+    "sentence transformers",
+    "embedding",
+    "embedding models"
+   ]
+  },
+  {
+   "name": "TF-IDF",
+   "category": "nlp",
+   "aliases": [
+    "tfidf",
+    "tf idf",
+    "bag of words",
+    "bag-of-words"
+   ]
+  },
+  {
+   "name": "Speech Recognition",
+   "category": "nlp",
+   "aliases": [
+    "asr",
+    "speech-to-text",
+    "whisper"
+   ]
+  },
+  {
+   "name": "LLMs",
+   "category": "genai",
+   "aliases": [
+    "llm",
+    "large language models",
+    "large language model",
+    "gpt",
+    "llama",
+    "gemini api",
+    "openai api"
+   ]
+  },
+  {
+   "name": "RAG",
+   "category": "genai",
+   "aliases": [
+    "retrieval augmented generation",
+    "retrieval-augmented generation"
+   ],
+   "implies": [
+    "LLMs"
+   ]
+  },
+  {
+   "name": "LangChain",
+   "category": "genai",
+   "aliases": [],
+   "group": "llm_framework",
+   "implies": [
+    "LLMs"
+   ]
+  },
+  {
+   "name": "LlamaIndex",
+   "category": "genai",
+   "aliases": [
+    "llama index",
+    "llama-index"
+   ],
+   "group": "llm_framework",
+   "implies": [
+    "LLMs"
+   ]
+  },
+  {
+   "name": "Prompt Engineering",
+   "category": "genai",
+   "aliases": [
+    "prompting",
+    "prompt design"
+   ]
+  },
+  {
+   "name": "Fine-tuning",
+   "category": "genai",
+   "aliases": [
+    "fine tuning",
+    "finetuning",
+    "fine-tuned",
+    "fine tuned",
+    "lora",
+    "qlora",
+    "peft",
+    "instruction tuning"
+   ],
+   "implies": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "name": "Vector Databases",
+   "category": "genai",
+   "aliases": [
+    "vector database",
+    "vector db",
+    "vector store",
+    "faiss",
+    "chromadb",
+    "chroma",
+    "pinecone",
+    "weaviate",
+    "milvus",
+    "pgvector",
+    "qdrant"
+   ]
+  },
+  {
+   "name": "Generative AI",
+   "category": "genai",
+   "aliases": [
+    "genai",
+    "gen ai",
+    "diffusion models",
+    "stable diffusion",
+    "gans",
+    "gan"
+   ]
+  },
+  {
+   "name": "AI Agents",
+   "category": "genai",
+   "aliases": [
+    "agentic",
+    "llm agents",
+    "tool calling",
+    "function calling"
+   ]
+  },
+  {
+   "name": "Computer Vision",
+   "category": "cv",
+   "aliases": [
+    "image processing",
+    "image classification"
+   ]
+  },
+  {
+   "name": "OpenCV",
+   "category": "cv",
+   "aliases": [
+    "cv2"
+   ],
+   "implies": [
+    "Computer Vision"
+   ]
+  },
+  {
+   "name": "Object Detection",
+   "category": "cv",
+   "aliases": [
+    "yolo",
+    "yolov5",
+    "yolov8",
+    "faster r-cnn"
+   ],
+   "group": "cv_task",
+   "implies": [
+    "Computer Vision"
+   ]
+  },
+  {
+   "name": "Image Segmentation",
+   "category": "cv",
+   "aliases": [
+    "segmentation",
+    "u-net",
+    "unet",
+    "semantic segmentation"
+   ],
+   "group": "cv_task",
+   "implies": [
+    "Computer Vision"
+   ]
+  },
+  {
+   "name": "Pandas",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "NumPy",
+   "category": "data",
+   "aliases": [
+    "numpy"
+   ]
+  },
+  {
+   "name": "SciPy",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "Matplotlib",
+   "category": "data",
+   "aliases": [],
+   "group": "plotting"
+  },
+  {
+   "name": "Seaborn",
+   "category": "data",
+   "aliases": [],
+   "group": "plotting"
+  },
+  {
+   "name": "Plotly",
+   "category": "data",
+   "aliases": [],
+   "group": "plotting"
+  },
+  {
+   "name": "Jupyter",
+   "category": "data",
+   "aliases": [
+    "jupyter notebook",
+    "jupyter notebooks",
+    "ipython"
+   ]
+  },
+  {
+   "name": "Excel",
+   "category": "data",
+   "aliases": [
+    "ms excel",
+    "microsoft excel",
+    "advanced excel",
+    "vlookup",
+    "pivot tables",
+    "pivot table"
+   ],
+   "group": "bi_tool"
+  },
+  {
+   "name": "Tableau",
+   "category": "data",
+   "aliases": [],
+   "group": "bi_tool",
+   "implies": [
+    "Data Visualization"
+   ]
+  },
+  {
+   "name": "Power BI",
+   "category": "data",
+   "aliases": [
+    "powerbi",
+    "power-bi",
+    "dax"
+   ],
+   "group": "bi_tool",
+   "implies": [
+    "Data Visualization"
+   ]
+  },
+  {
+   "name": "Data Visualization",
+   "category": "data",
+   "aliases": [
+    "data visualisation",
+    "dashboards",
+    "dashboard",
+    "dashboarding"
+   ]
+  },
+  {
+   "name": "Data Cleaning",
+   "category": "data",
+   "aliases": [
+    "data preprocessing",
+    "data wrangling",
+    "data preparation",
+    "preprocessing"
+   ]
+  },
+  {
+   "name": "Exploratory Data Analysis",
+   "category": "data",
+   "aliases": [
+    "eda"
+   ]
+  },
+  {
+   "name": "Apache Spark",
+   "category": "data",
+   "aliases": [
+    "spark",
+    "pyspark"
+   ],
+   "group": "big_data"
+  },
+  {
+   "name": "Hadoop",
+   "category": "data",
+   "aliases": [
+    "hdfs",
+    "hive"
+   ],
+   "group": "big_data"
+  },
+  {
+   "name": "ETL",
+   "category": "data",
+   "aliases": [
+    "data pipelines",
+    "data pipeline",
+    "elt"
+   ],
+   "group": "orchestration"
+  },
+  {
+   "name": "Airflow",
+   "category": "data",
+   "aliases": [
+    "apache airflow"
+   ],
+   "group": "orchestration"
+  },
+  {
+   "name": "dbt",
+   "category": "data",
+   "aliases": [],
+   "case_sensitive": true,
+   "group": "orchestration"
+  },
+  {
+   "name": "PostgreSQL",
+   "category": "databases",
+   "aliases": [
+    "postgres",
+    "psql"
+   ],
+   "group": "relational_db",
+   "implies": [
+    "SQL"
+   ]
+  },
+  {
+   "name": "MySQL",
+   "category": "databases",
+   "aliases": [],
+   "group": "relational_db",
+   "implies": [
+    "SQL"
+   ]
+  },
+  {
+   "name": "SQLite",
+   "category": "databases",
+   "aliases": [],
+   "group": "relational_db",
+   "implies": [
+    "SQL"
+   ]
+  },
+  {
+   "name": "MongoDB",
+   "category": "databases",
+   "aliases": [
+    "mongo"
+   ],
+   "group": "nosql_db"
+  },
+  {
+   "name": "Redis",
+   "category": "databases",
+   "aliases": [],
+   "group": "nosql_db"
+  },
+  {
+   "name": "Elasticsearch",
+   "category": "databases",
+   "aliases": [
+    "elastic search",
+    "opensearch"
+   ]
+  },
+  {
+   "name": "Cassandra",
+   "category": "databases",
+   "aliases": [],
+   "group": "nosql_db"
+  },
+  {
+   "name": "DynamoDB",
+   "category": "databases",
+   "aliases": [],
+   "group": "nosql_db"
+  },
+  {
+   "name": "BigQuery",
+   "category": "databases",
+   "aliases": [
+    "big query"
+   ],
+   "group": "warehouse"
+  },
+  {
+   "name": "Snowflake",
+   "category": "databases",
+   "aliases": [],
+   "group": "warehouse"
+  },
+  {
+   "name": "DBMS",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "database management systems",
+    "database design",
+    "normalization"
+   ]
+  },
+  {
+   "name": "AWS",
+   "category": "cloud_devops",
+   "aliases": [
+    "amazon web services",
+    "ec2",
+    "s3",
+    "aws lambda",
+    "sagemaker"
+   ],
+   "group": "cloud_provider"
+  },
+  {
+   "name": "GCP",
+   "category": "cloud_devops",
+   "aliases": [
+    "google cloud",
+    "google cloud platform",
+    "vertex ai"
+   ],
+   "group": "cloud_provider"
+  },
+  {
+   "name": "Azure",
+   "category": "cloud_devops",
+   "aliases": [
+    "microsoft azure"
+   ],
+   "group": "cloud_provider"
+  },
+  {
+   "name": "Docker",
+   "category": "cloud_devops",
+   "aliases": [
+    "containerization",
+    "containerized",
+    "dockerized",
+    "docker compose",
+    "docker-compose"
+   ]
+  },
+  {
+   "name": "Kubernetes",
+   "category": "cloud_devops",
+   "aliases": [
+    "k8s",
+    "helm"
+   ],
+   "implies": [
+    "Docker"
+   ]
+  },
+  {
+   "name": "CI/CD",
+   "category": "cloud_devops",
+   "aliases": [
+    "ci cd",
+    "continuous integration",
+    "continuous deployment",
+    "github actions",
+    "jenkins",
+    "gitlab ci"
+   ]
+  },
+  {
+   "name": "Linux",
+   "category": "cloud_devops",
+   "aliases": [
+    "unix",
+    "ubuntu"
+   ]
+  },
+  {
+   "name": "Git",
+   "category": "cloud_devops",
+   "aliases": [
+    "version control"
+   ]
+  },
+  {
+   "name": "Terraform",
+   "category": "cloud_devops",
+   "aliases": [
+    "infrastructure as code"
+   ]
+  },
+  {
+   "name": "Nginx",
+   "category": "cloud_devops",
+   "aliases": []
+  },
+  {
+   "name": "Kafka",
+   "category": "cloud_devops",
+   "aliases": [
+    "apache kafka"
+   ],
+   "group": "message_queue"
+  },
+  {
+   "name": "RabbitMQ",
+   "category": "cloud_devops",
+   "aliases": [
+    "message queue",
+    "message queues"
+   ],
+   "group": "message_queue"
+  },
+  {
+   "name": "MLflow",
+   "category": "mlops",
+   "aliases": [],
+   "group": "experiment_tracking"
+  },
+  {
+   "name": "Weights & Biases",
+   "category": "mlops",
+   "aliases": [
+    "wandb",
+    "weights and biases"
+   ],
+   "group": "experiment_tracking"
+  },
+  {
+   "name": "MLOps",
+   "category": "mlops",
+   "aliases": [
+    "model deployment",
+    "model serving",
+    "model monitoring"
+   ]
+  },
+  {
+   "name": "DVC",
+   "category": "mlops",
+   "aliases": [
+    "data version control"
+   ],
+   "group": "experiment_tracking"
+  },
+  {
+   "name": "Streamlit",
+   "category": "mlops",
+   "aliases": [],
+   "group": "ml_demo_ui"
+  },
+  {
+   "name": "Gradio",
+   "category": "mlops",
+   "aliases": [],
+   "group": "ml_demo_ui"
+  },
+  {
+   "name": "FastAPI",
+   "category": "web",
+   "aliases": [
+    "fast api"
+   ],
+   "group": "python_web",
+   "implies": [
+    "REST APIs"
+   ]
+  },
+  {
+   "name": "Flask",
+   "category": "web",
+   "aliases": [],
+   "group": "python_web",
+   "implies": [
+    "REST APIs"
+   ]
+  },
+  {
+   "name": "Django",
+   "category": "web",
+   "aliases": [
+    "django rest framework",
+    "drf"
+   ],
+   "group": "python_web",
+   "implies": [
+    "REST APIs"
+   ]
+  },
+  {
+   "name": "Node.js",
+   "category": "web",
+   "aliases": [
+    "nodejs",
+    "node js"
+   ],
+   "group": "backend_framework",
+   "implies": [
+    "JavaScript"
+   ]
+  },
+  {
+   "name": "Express.js",
+   "category": "web",
+   "aliases": [
+    "expressjs"
+   ],
+   "group": "backend_framework",
+   "implies": [
+    "REST APIs",
+    "Node.js"
+   ]
+  },
+  {
+   "name": "Spring Boot",
+   "category": "web",
+   "aliases": [
+    "springboot"
+   ],
+   "group": "backend_framework",
+   "implies": [
+    "REST APIs",
+    "Java"
+   ]
+  },
+  {
+   "name": "React",
+   "category": "web",
+   "aliases": [
+    "react.js",
+    "reactjs",
+    "react js"
+   ],
+   "group": "frontend_framework",
+   "implies": [
+    "JavaScript"
+   ]
+  },
+  {
+   "name": "Next.js",
+   "category": "web",
+   "aliases": [
+    "nextjs"
+   ],
+   "group": "frontend_framework",
+   "implies": [
+    "React"
+   ]
+  },
+  {
+   "name": "Angular",
+   "category": "web",
+   "aliases": [
+    "angularjs"
+   ],
+   "group": "frontend_framework"
+  },
+  {
+   "name": "Vue.js",
+   "category": "web",
+   "aliases": [
+    "vue",
+    "vuejs"
+   ],
+   "group": "frontend_framework"
+  },
+  {
+   "name": "HTML",
+   "category": "web",
+   "aliases": [
+    "html5"
+   ]
+  },
+  {
+   "name": "CSS",
+   "category": "web",
+   "aliases": [
+    "css3",
+    "tailwind",
+    "tailwind css",
+    "sass",
+    "bootstrap"
+   ]
+  },
+  {
+   "name": "Redux",
+   "category": "web",
+   "aliases": [],
+   "implies": [
+    "React"
+   ]
+  },
+  {
+   "name": "REST APIs",
+   "category": "web",
+   "aliases": [
+    "rest api",
+    "restful api",
+    "restful apis",
+    "restful",
+    "api development"
+   ],
+   "group": "api_style"
+  },
+  {
+   "name": "GraphQL",
+   "category": "web",
+   "aliases": [],
+   "group": "api_style"
+  },
+  {
+   "name": "gRPC",
+   "category": "web",
+   "aliases": [],
+   "group": "api_style"
+  },
+  {
+   "name": "WebSockets",
+   "category": "web",
+   "aliases": [
+    "websocket",
+    "socket.io"
+   ]
+  },
+  {
+   "name": "Authentication",
+   "category": "web",
+   "aliases": [
+    "oauth",
+    "oauth2",
+    "jwt",
+    "authorization"
+   ]
+  },
+  {
+   "name": "Microservices",
+   "category": "web",
+   "aliases": [
+    "microservice",
+    "micro-services",
+    "microservice architecture"
+   ]
+  },
+  {
+   "name": "Data Structures and Algorithms",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "dsa",
+    "data structures",
+    "algorithms",
+    "competitive programming",
+    "leetcode"
+   ]
+  },
+  {
+   "name": "Object-Oriented Programming",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "oop",
+    "oops",
+    "object oriented programming",
+    "object-oriented design"
+   ]
+  },
+  {
+   "name": "Operating Systems",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "os concepts"
+   ]
+  },
+  {
+   "name": "Computer Networks",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "networking",
+    "tcp/ip"
+   ]
+  },
+  {
+   "name": "System Design",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "distributed systems",
+    "scalable systems",
+    "low level design",
+    "high level design"
+   ]
+  },
+  {
+   "name": "Unit Testing",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "pytest",
+    "junit",
+    "jest",
+    "unittest",
+    "test-driven development",
+    "tdd",
+    "testing"
+   ]
+  },
+  {
+   "name": "Caching",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "cache"
+   ]
+  },
+  {
+   "name": "Concurrency",
+   "category": "cs_fundamentals",
+   "aliases": [
+    "multithreading",
+    "multi-threading",
+    "asynchronous programming",
+    "asyncio"
+   ]
+  }
+ ]
+}
