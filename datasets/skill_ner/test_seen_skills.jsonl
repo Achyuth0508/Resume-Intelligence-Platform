@@ -1,0 +1,300 @@
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Introduced precision and recall to validate incoming data.", "spans": [[11, 31]]}
+{"text": "Evaluated qdrant as an alternative to MATLAB.", "spans": [[10, 16], [38, 44]]}
+{"text": "Our team standardised on text mining for all new services.", "spans": [[25, 36]]}
+{"text": "Stack - Transformers, api development, agentic", "spans": [[8, 20], [22, 37], [39, 46]]}
+{"text": "Evaluated Prompt Engineering as an alternative to Sentiment Analysis.", "spans": [[10, 28], [50, 68]]}
+{"text": "Maintained internal tooling written with Data Cleaning.", "spans": [[41, 54]]}
+{"text": "Wrote a prototype in classifier during the hackathon.", "spans": [[21, 31]]}
+{"text": "Stack - Operating Systems, django rest framework, Prompt Engineering", "spans": [[8, 25], [27, 48], [50, 68]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Ported the analytics module to time-series.", "spans": [[31, 42]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Gained practical experience in convolutional neural networks.", "spans": [[31, 60]]}
+{"text": "Maintained internal tooling written with Airflow.", "spans": [[41, 48]]}
+{"text": "Gained practical experience in tdd.", "spans": [[31, 34]]}
+{"text": "Evaluated Time Series as an alternative to NumPy.", "spans": [[10, 21], [43, 48]]}
+{"text": "Our team standardised on classifier for all new services.", "spans": [[25, 35]]}
+{"text": "Shipped features using power-bi together with tensorflow.", "spans": [[23, 31], [46, 56]]}
+{"text": "Stack - version control, segmentation, Generative AI", "spans": [[8, 23], [25, 37], [39, 52]]}
+{"text": "Stack - vertex ai, Fine-tuning, recommendation system", "spans": [[8, 17], [19, 30], [32, 53]]}
+{"text": "Gained practical experience in transformer.", "spans": [[31, 42]]}
+{"text": "Shipped features using Text Classification together with os concepts.", "spans": [[23, 42], [57, 68]]}
+{"text": "Introduced Concurrency to validate incoming data.", "spans": [[11, 22]]}
+{"text": "Shipped features using a/b testing together with JAX.", "spans": [[23, 34], [49, 52]]}
+{"text": "Core competencies: github actions; Seaborn; classifiers", "spans": [[19, 33], [35, 42], [44, 55]]}
+{"text": "Stack - collaborative filtering, chroma, MLflow", "spans": [[8, 31], [33, 39], [41, 47]]}
+{"text": "Shipped features using database design together with wandb.", "spans": [[23, 38], [53, 58]]}
+{"text": "Reduced build time by moving to Kotlin.", "spans": [[32, 38]]}
+{"text": "Engineered a streaming platform on nextjs and ner.", "spans": [[35, 41], [46, 49]]}
+{"text": "Reduced build time by moving to power-bi.", "spans": [[32, 40]]}
+{"text": "Stack - Supervised Learning, roberta, sentence-transformers", "spans": [[8, 27], [29, 36], [38, 59]]}
+{"text": "Stack - Concurrency, amazon web services, NumPy", "spans": [[8, 19], [21, 40], [42, 47]]}
+{"text": "Maintained internal tooling written with gradient boosting.", "spans": [[41, 58]]}
+{"text": "Introduced Operating Systems to validate incoming data.", "spans": [[11, 28]]}
+{"text": "Introduced networking to validate incoming data.", "spans": [[11, 21]]}
+{"text": "Introduced lightgbm to validate incoming data.", "spans": [[11, 19]]}
+{"text": "Evaluated cross-validation as an alternative to attention mechanism.", "spans": [[10, 26], [48, 67]]}
+{"text": "Introduced Hadoop to validate incoming data.", "spans": [[11, 17]]}
+{"text": "Maintained internal tooling written with Feature Engineering.", "spans": [[41, 60]]}
+{"text": "Introduced shell scripting to validate incoming data.", "spans": [[11, 26]]}
+{"text": "Evaluated vuejs as an alternative to testing.", "spans": [[10, 15], [37, 44]]}
+{"text": "Evaluated abstractive summarization as an alternative to neural network.", "spans": [[10, 35], [57, 71]]}
+{"text": "Gained practical experience in GCP.", "spans": [[31, 34]]}
+{"text": "Shipped features using tfidf together with nextjs.", "spans": [[23, 28], [43, 49]]}
+{"text": "Introduced ms excel to validate incoming data.", "spans": [[11, 19]]}
+{"text": "Core competencies: test-driven development; gru; expressjs", "spans": [[19, 42], [44, 47], [49, 58]]}
+{"text": "Introduced Computer Vision to validate incoming data.", "spans": [[11, 26]]}
+{"text": "Maintained internal tooling written with Elasticsearch.", "spans": [[41, 54]]}
+{"text": "Wrote a prototype in golang during the hackathon.", "spans": [[21, 27]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Stack - Authentication, deep-learning, database management systems", "spans": [[8, 22], [24, 37], [39, 66]]}
+{"text": "Our team standardised on dbt for all new services.", "spans": [[25, 28]]}
+{"text": "Evaluated data preparation as an alternative to golang.", "spans": [[10, 26], [48, 54]]}
+{"text": "Shipped features using psql together with instruction tuning.", "spans": [[23, 27], [42, 60]]}
+{"text": "Reduced build time by moving to oops.", "spans": [[32, 36]]}
+{"text": "Shipped features using bag of words together with gemini api.", "spans": [[23, 35], [50, 60]]}
+{"text": "Introduced Apache Spark to validate incoming data.", "spans": [[11, 23]]}
+{"text": "Engineered a streaming platform on elt and Elasticsearch.", "spans": [[35, 38], [43, 56]]}
+{"text": "Core competencies: transformer; html5; sagemaker", "spans": [[19, 30], [32, 37], [39, 48]]}
+{"text": "Ported the analytics module to Scala.", "spans": [[31, 36]]}
+{"text": "Wrote a prototype in openai api during the hackathon.", "spans": [[21, 31]]}
+{"text": "Introduced vue to validate incoming data.", "spans": [[11, 14]]}
+{"text": "Stack - gen ai, springboot, convolutional neural network", "spans": [[8, 14], [16, 26], [28, 56]]}
+{"text": "Maintained internal tooling written with Prompt Engineering.", "spans": [[41, 59]]}
+{"text": "Ported the analytics module to continuous integration.", "spans": [[31, 53]]}
+{"text": "Core competencies: es6; sagemaker; qdrant", "spans": [[19, 22], [24, 33], [35, 41]]}
+{"text": "Our team standardised on elt for all new services.", "spans": [[25, 28]]}
+{"text": "Our team standardised on Computer Networks for all new services.", "spans": [[25, 42]]}
+{"text": "Our team standardised on retrieval-augmented generation for all new services.", "spans": [[25, 55]]}
+{"text": "Maintained internal tooling written with C++.", "spans": [[41, 44]]}
+{"text": "Maintained internal tooling written with recommendation engine.", "spans": [[41, 62]]}
+{"text": "Engineered a streaming platform on github actions and continuous integration.", "spans": [[35, 49], [54, 76]]}
+{"text": "Engineered a streaming platform on time-series and sql.", "spans": [[35, 46], [51, 54]]}
+{"text": "Core competencies: Generative AI; time-series; containerized", "spans": [[19, 32], [34, 45], [47, 60]]}
+{"text": "Core competencies: torch; nodejs; Time Series", "spans": [[19, 24], [26, 32], [34, 45]]}
+{"text": "Engineered a streaming platform on fast api and instruction tuning.", "spans": [[35, 43], [48, 66]]}
+{"text": "Our team standardised on FastAPI for all new services.", "spans": [[25, 32]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Maintained internal tooling written with catboost.", "spans": [[41, 49]]}
+{"text": "Our team standardised on high level design for all new services.", "spans": [[25, 42]]}
+{"text": "Ported the analytics module to pivot tables.", "spans": [[31, 43]]}
+{"text": "Ported the analytics module to postgresql.", "spans": [[31, 41]]}
+{"text": "Core competencies: self-attention; Gradient Boosting; database design", "spans": [[19, 33], [35, 52], [54, 69]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Passionate about building products people love.", "spans": []}
+{"text": "Maintained internal tooling written with tailwind.", "spans": [[41, 49]]}
+{"text": "Evaluated restful api as an alternative to Excel.", "spans": [[10, 21], [43, 48]]}
+{"text": "Gained practical experience in shell scripting.", "spans": [[31, 46]]}
+{"text": "Engineered a streaming platform on neural network and data visualisation.", "spans": [[35, 49], [54, 72]]}
+{"text": "Wrote a prototype in transformer models during the hackathon.", "spans": [[21, 39]]}
+{"text": "Engineered a streaming platform on time-series and C#.", "spans": [[35, 46], [51, 53]]}
+{"text": "Introduced model monitoring to validate incoming data.", "spans": [[11, 27]]}
+{"text": "Evaluated SQL as an alternative to gans.", "spans": [[10, 13], [35, 39]]}
+{"text": "Our team standardised on llm for all new services.", "spans": [[25, 28]]}
+{"text": "Maintained internal tooling written with rnns.", "spans": [[41, 45]]}
+{"text": "Maintained internal tooling written with Regression.", "spans": [[41, 51]]}
+{"text": "Engineered a streaming platform on oauth2 and oauth2.", "spans": [[35, 41], [46, 52]]}
+{"text": "Reduced build time by moving to tensorflow2.", "spans": [[32, 43]]}
+{"text": "Maintained internal tooling written with DynamoDB.", "spans": [[41, 49]]}
+{"text": "Engineered a streaming platform on bag-of-words and hugging face transformers.", "spans": [[35, 47], [52, 77]]}
+{"text": "Shipped features using data visualisation together with Computer Networks.", "spans": [[23, 41], [56, 73]]}
+{"text": "Introduced Concurrency to validate incoming data.", "spans": [[11, 22]]}
+{"text": "Our team standardised on Classification for all new services.", "spans": [[25, 39]]}
+{"text": "Core competencies: vector databases; normalization; tensorflow2", "spans": [[19, 35], [37, 50], [52, 63]]}
+{"text": "Wrote a prototype in retrieval-augmented generation during the hackathon.", "spans": [[21, 51]]}
+{"text": "Stack - dashboard, Kafka, AI Agents", "spans": [[8, 17], [19, 24], [26, 35]]}
+{"text": "Introduced message queues to validate incoming data.", "spans": [[11, 25]]}
+{"text": "Introduced distilbert to validate incoming data.", "spans": [[11, 21]]}
+{"text": "Maintained internal tooling written with huggingface.", "spans": [[41, 52]]}
+{"text": "Wrote a prototype in Elasticsearch during the hackathon.", "spans": [[21, 34]]}
+{"text": "Reduced build time by moving to spaCy.", "spans": [[32, 37]]}
+{"text": "Maintained internal tooling written with opensearch.", "spans": [[41, 51]]}
+{"text": "Core competencies: retrieval-augmented generation; abstractive summarization; data version control", "spans": [[19, 49], [51, 76], [78, 98]]}
+{"text": "Ported the analytics module to vertex ai.", "spans": [[31, 40]]}
+{"text": "Introduced TypeScript to validate incoming data.", "spans": [[11, 21]]}
+{"text": "Maintained internal tooling written with Text Classification.", "spans": [[41, 60]]}
+{"text": "Introduced classifiers to validate incoming data.", "spans": [[11, 22]]}
+{"text": "Gained practical experience in Question Answering.", "spans": [[31, 49]]}
+{"text": "Shipped features using openai api together with fast api.", "spans": [[23, 33], [48, 56]]}
+{"text": "Ported the analytics module to image classification.", "spans": [[31, 51]]}
+{"text": "Introduced HTML to validate incoming data.", "spans": [[11, 15]]}
+{"text": "Evaluated JAX as an alternative to multithreading.", "spans": [[10, 13], [35, 49]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Wrote a prototype in recommendation engine during the hackathon.", "spans": [[21, 42]]}
+{"text": "Core competencies: peft; dockerized; Named Entity Recognition", "spans": [[19, 23], [25, 35], [37, 61]]}
+{"text": "Ported the analytics module to jupyter notebook.", "spans": [[31, 47]]}
+{"text": "Maintained internal tooling written with machine-learning.", "spans": [[41, 57]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Our team standardised on semantic segmentation for all new services.", "spans": [[25, 46]]}
+{"text": "Maintained internal tooling written with message queues.", "spans": [[41, 55]]}
+{"text": "Maintained internal tooling written with elastic search.", "spans": [[41, 55]]}
+{"text": "Stack - scipy, Kubernetes, data preparation", "spans": [[8, 13], [15, 25], [27, 43]]}
+{"text": "Introduced opinion mining to validate incoming data.", "spans": [[11, 25]]}
+{"text": "Reduced build time by moving to api development.", "spans": [[32, 47]]}
+{"text": "Ported the analytics module to Scala.", "spans": [[31, 36]]}
+{"text": "Introduced ms excel to validate incoming data.", "spans": [[11, 19]]}
+{"text": "Maintained internal tooling written with Model Evaluation.", "spans": [[41, 57]]}
+{"text": "Engineered a streaming platform on self-attention and Concurrency.", "spans": [[35, 49], [54, 65]]}
+{"text": "Introduced tailwind to validate incoming data.", "spans": [[11, 19]]}
+{"text": "Engineered a streaming platform on SciPy and Weights & Biases.", "spans": [[35, 40], [45, 61]]}
+{"text": "Reduced build time by moving to tcp/ip.", "spans": [[32, 38]]}
+{"text": "Gained practical experience in Data Structures and Algorithms.", "spans": [[31, 61]]}
+{"text": "Introduced data structures to validate incoming data.", "spans": [[11, 26]]}
+{"text": "Engineered a streaming platform on shell script and ms excel.", "spans": [[35, 47], [52, 60]]}
+{"text": "Introduced opinion mining to validate incoming data.", "spans": [[11, 25]]}
+{"text": "Stack - vertex ai, question-answering, prompting", "spans": [[8, 17], [19, 37], [39, 48]]}
+{"text": "Reduced build time by moving to nodejs.", "spans": [[32, 38]]}
+{"text": "Engineered a streaming platform on large language model and Rust.", "spans": [[35, 55], [60, 64]]}
+{"text": "Engineered a streaming platform on helm and SQLite.", "spans": [[35, 39], [44, 50]]}
+{"text": "Core competencies: sentence transformers; TF-IDF; Time Series", "spans": [[19, 40], [42, 48], [50, 61]]}
+{"text": "Stack - data version control, Model Evaluation, sentiment classification model", "spans": [[8, 28], [30, 46], [48, 78]]}
+{"text": "Maintained internal tooling written with model monitoring.", "spans": [[41, 57]]}
+{"text": "Shipped features using power-bi together with pivot table.", "spans": [[23, 31], [46, 57]]}
+{"text": "Reduced build time by moving to intent classification.", "spans": [[32, 53]]}
+{"text": "Our team standardised on Speech Recognition for all new services.", "spans": [[25, 43]]}
+{"text": "Ported the analytics module to database design.", "spans": [[31, 46]]}
+{"text": "Maintained internal tooling written with Elasticsearch.", "spans": [[41, 54]]}
+{"text": "Our team standardised on TF-IDF for all new services.", "spans": [[25, 31]]}
+{"text": "Ported the analytics module to AI Agents.", "spans": [[31, 40]]}
+{"text": "Gained practical experience in psql.", "spans": [[31, 35]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Passionate about building products people love.", "spans": []}
+{"text": "Evaluated yolov5 as an alternative to semantic segmentation.", "spans": [[10, 16], [38, 59]]}
+{"text": "Passionate about building products people love.", "spans": []}
+{"text": "Introduced segmentation to validate incoming data.", "spans": [[11, 23]]}
+{"text": "Wrote a prototype in data pipelines during the hackathon.", "spans": [[21, 35]]}
+{"text": "Wrote a prototype in forecasting during the hackathon.", "spans": [[21, 32]]}
+{"text": "Our team standardised on csharp for all new services.", "spans": [[25, 31]]}
+{"text": "Engineered a streaming platform on Embeddings and Gradient Boosting.", "spans": [[35, 45], [50, 67]]}
+{"text": "Ported the analytics module to statistical analysis.", "spans": [[31, 51]]}
+{"text": "Our team standardised on convolutional neural network for all new services.", "spans": [[25, 53]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Reduced build time by moving to Concurrency.", "spans": [[32, 43]]}
+{"text": "Our team standardised on AI Agents for all new services.", "spans": [[25, 34]]}
+{"text": "Our team standardised on nltk for all new services.", "spans": [[25, 29]]}
+{"text": "Gained practical experience in data visualisation.", "spans": [[31, 49]]}
+{"text": "Gained practical experience in Django.", "spans": [[31, 37]]}
+{"text": "Shipped features using text analytics together with leetcode.", "spans": [[23, 37], [52, 60]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Wrote a prototype in embedding during the hackathon.", "spans": [[21, 30]]}
+{"text": "Reduced build time by moving to eda.", "spans": [[32, 35]]}
+{"text": "Engineered a streaming platform on large language model and Regression.", "spans": [[35, 55], [60, 70]]}
+{"text": "Shipped features using Linux together with oop.", "spans": [[23, 28], [43, 46]]}
+{"text": "Gained practical experience in hf transformers.", "spans": [[31, 46]]}
+{"text": "Introduced data preparation to validate incoming data.", "spans": [[11, 27]]}
+{"text": "Evaluated Model Evaluation as an alternative to gen ai.", "spans": [[10, 26], [48, 54]]}
+{"text": "Shipped features using Data Cleaning together with ecmascript.", "spans": [[23, 36], [51, 61]]}
+{"text": "Wrote a prototype in GCP during the hackathon.", "spans": [[21, 24]]}
+{"text": "Wrote a prototype in opinion mining during the hackathon.", "spans": [[21, 35]]}
+{"text": "Engineered a streaming platform on LangChain and airflow.", "spans": [[35, 44], [49, 56]]}
+{"text": "Ported the analytics module to Question Answering.", "spans": [[31, 49]]}
+{"text": "Shipped features using llama-index together with structured query language.", "spans": [[23, 34], [49, 74]]}
+{"text": "Stack - dashboarding, speech-to-text, Django", "spans": [[8, 20], [22, 36], [38, 44]]}
+{"text": "Stack - ipython, abstractive summarization, NumPy", "spans": [[8, 15], [17, 42], [44, 49]]}
+{"text": "Wrote a prototype in Object-Oriented Programming during the hackathon.", "spans": [[21, 48]]}
+{"text": "Wrote a prototype in apache kafka during the hackathon.", "spans": [[21, 33]]}
+{"text": "Core competencies: hf transformers; apache airflow; text analytics", "spans": [[19, 34], [36, 50], [52, 66]]}
+{"text": "Core competencies: ETL; Elasticsearch; convolutional neural network", "spans": [[19, 22], [24, 37], [39, 67]]}
+{"text": "Engineered a streaming platform on websocket and elasticsearch.", "spans": [[35, 44], [49, 62]]}
+{"text": "Engineered a streaming platform on roc-auc and FastAPI.", "spans": [[35, 42], [47, 54]]}
+{"text": "Shipped features using chromadb together with low level design.", "spans": [[23, 31], [46, 62]]}
+{"text": "Our team standardised on Classification for all new services.", "spans": [[25, 39]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Gained practical experience in precision and recall.", "spans": [[31, 51]]}
+{"text": "Engineered a streaming platform on prompting and spark.", "spans": [[35, 44], [49, 54]]}
+{"text": "Evaluated Tableau as an alternative to ec2.", "spans": [[10, 17], [39, 42]]}
+{"text": "Our team standardised on wandb for all new services.", "spans": [[25, 30]]}
+{"text": "Passionate about building products people love.", "spans": []}
+{"text": "Wrote a prototype in gpt during the hackathon.", "spans": [[21, 24]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Reduced build time by moving to retrieval-augmented generation.", "spans": [[32, 62]]}
+{"text": "Gained practical experience in elastic search.", "spans": [[31, 45]]}
+{"text": "Reduced build time by moving to pivot tables.", "spans": [[32, 44]]}
+{"text": "Core competencies: catboost; data wrangling; tensorflow", "spans": [[19, 27], [29, 43], [45, 55]]}
+{"text": "Reduced build time by moving to jest.", "spans": [[32, 36]]}
+{"text": "Reduced build time by moving to Text Summarization.", "spans": [[32, 50]]}
+{"text": "Engineered a streaming platform on gen ai and Linux.", "spans": [[35, 41], [46, 51]]}
+{"text": "Maintained internal tooling written with nodejs.", "spans": [[41, 47]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Ported the analytics module to ecmascript.", "spans": [[31, 41]]}
+{"text": "Reduced build time by moving to spaCy.", "spans": [[32, 37]]}
+{"text": "Core competencies: llama; SciPy; Elasticsearch", "spans": [[19, 24], [26, 31], [33, 46]]}
+{"text": "Our team standardised on Concurrency for all new services.", "spans": [[25, 36]]}
+{"text": "Wrote a prototype in data pipelines during the hackathon.", "spans": [[21, 35]]}
+{"text": "Core competencies: drf; Generative AI; hyperparameter tuning", "spans": [[19, 22], [24, 37], [39, 60]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Shipped features using TypeScript together with REST APIs.", "spans": [[23, 33], [48, 57]]}
+{"text": "Wrote a prototype in u-net during the hackathon.", "spans": [[21, 26]]}
+{"text": "Shipped features using ecmascript together with Linux.", "spans": [[23, 33], [48, 53]]}
+{"text": "Shipped features using neural network together with Plotly.", "spans": [[23, 37], [52, 58]]}
+{"text": "Stack - transformer, Exploratory Data Analysis, gen ai", "spans": [[8, 19], [21, 46], [48, 54]]}
+{"text": "Maintained internal tooling written with CNN.", "spans": [[41, 44]]}
+{"text": "Introduced elt to validate incoming data.", "spans": [[11, 14]]}
+{"text": "Introduced github actions to validate incoming data.", "spans": [[11, 25]]}
+{"text": "Evaluated ONNX as an alternative to gru.", "spans": [[10, 14], [36, 39]]}
+{"text": "Ported the analytics module to eda.", "spans": [[31, 34]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Reduced build time by moving to containerization.", "spans": [[32, 48]]}
+{"text": "Reduced build time by moving to document classifier.", "spans": [[32, 51]]}
+{"text": "Reduced build time by moving to restful api.", "spans": [[32, 43]]}
+{"text": "Maintained internal tooling written with qlora.", "spans": [[41, 46]]}
+{"text": "Introduced qlora to validate incoming data.", "spans": [[11, 16]]}
+{"text": "Wrote a prototype in es6 during the hackathon.", "spans": [[21, 24]]}
+{"text": "Evaluated apache kafka as an alternative to MySQL.", "spans": [[10, 22], [44, 49]]}
+{"text": "Reduced build time by moving to dashboard.", "spans": [[32, 41]]}
+{"text": "Introduced image classification to validate incoming data.", "spans": [[11, 31]]}
+{"text": "Gained practical experience in regression analysis.", "spans": [[31, 50]]}
+{"text": "Wrote a prototype in recommendation engine during the hackathon.", "spans": [[21, 42]]}
+{"text": "Core competencies: image segmentation; lstm; model deployment", "spans": [[19, 37], [39, 43], [45, 61]]}
+{"text": "Gained practical experience in data wrangling.", "spans": [[31, 45]]}
+{"text": "Our team standardised on fine tuned for all new services.", "spans": [[25, 35]]}
+{"text": "Evaluated hugging face transformers as an alternative to data wrangling.", "spans": [[10, 35], [57, 71]]}
+{"text": "Maintained internal tooling written with Elasticsearch.", "spans": [[41, 54]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Core competencies: large language model; sentiment classification model; sentiment classification", "spans": [[19, 39], [41, 71], [73, 97]]}
+{"text": "Wrote a prototype in microsoft excel during the hackathon.", "spans": [[21, 36]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Gained practical experience in System Design.", "spans": [[31, 44]]}
+{"text": "Ported the analytics module to llama-index.", "spans": [[31, 42]]}
+{"text": "Wrote a prototype in u-net during the hackathon.", "spans": [[21, 26]]}
+{"text": "Shipped features using bag of words together with classifier.", "spans": [[23, 35], [50, 60]]}
+{"text": "Gained practical experience in test-driven development.", "spans": [[31, 54]]}
+{"text": "Evaluated roberta as an alternative to Concurrency.", "spans": [[10, 17], [39, 50]]}
+{"text": "Stack - yolov5, Plotly, text analytics", "spans": [[8, 14], [16, 22], [24, 38]]}
+{"text": "Introduced CI/CD to validate incoming data.", "spans": [[11, 16]]}
+{"text": "Passionate about building products people love.", "spans": []}
+{"text": "Reduced build time by moving to Computer Vision.", "spans": [[32, 47]]}
+{"text": "Gained practical experience in sklearn.", "spans": [[31, 38]]}
+{"text": "Gained practical experience in chromadb.", "spans": [[31, 39]]}
+{"text": "Ported the analytics module to tool calling.", "spans": [[31, 43]]}
+{"text": "Reduced build time by moving to precision and recall.", "spans": [[32, 52]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Our team standardised on random forests for all new services.", "spans": [[25, 39]]}
+{"text": "Engineered a streaming platform on vertex ai and Exploratory Data Analysis.", "spans": [[35, 44], [49, 74]]}
+{"text": "Introduced tcp/ip to validate incoming data.", "spans": [[11, 17]]}
+{"text": "Our team standardised on Scikit-learn for all new services.", "spans": [[25, 37]]}
+{"text": "Introduced image classification to validate incoming data.", "spans": [[11, 31]]}
+{"text": "Our team standardised on Machine Learning for all new services.", "spans": [[25, 41]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Core competencies: diffusion models; opensearch; text classifier", "spans": [[19, 35], [37, 47], [49, 64]]}
+{"text": "Core competencies: MongoDB; Redis; hugging face transformers", "spans": [[19, 26], [28, 33], [35, 60]]}
+{"text": "Gained practical experience in AI Agents.", "spans": [[31, 40]]}
+{"text": "Gained practical experience in vertex ai.", "spans": [[31, 40]]}
+{"text": "Stack - GCP, Text Summarization, tensorflow", "spans": [[8, 11], [13, 31], [33, 43]]}
+{"text": "Introduced Time Series to validate incoming data.", "spans": [[11, 22]]}
+{"text": "Introduced Computer Networks to validate incoming data.", "spans": [[11, 28]]}
+{"text": "Shipped features using gbm together with github actions.", "spans": [[23, 26], [41, 55]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Maintained internal tooling written with expressjs.", "spans": [[41, 50]]}
+{"text": "Core competencies: MLflow; Airflow; GCP", "spans": [[19, 25], [27, 34], [36, 39]]}
+{"text": "Evaluated image processing as an alternative to text classifier.", "spans": [[10, 26], [48, 63]]}
+{"text": "Stack - u-net, chromadb, neural networks", "spans": [[8, 13], [15, 23], [25, 40]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Stack - Model Evaluation, hyperparameter tuning, neural networks", "spans": [[8, 24], [26, 47], [49, 64]]}
+{"text": "Ported the analytics module to hf transformers.", "spans": [[31, 46]]}
+{"text": "Ported the analytics module to WebSockets.", "spans": [[31, 41]]}
+{"text": "Our team standardised on LangChain for all new services.", "spans": [[25, 34]]}
+{"text": "Engineered a streaming platform on oauth and Matplotlib.", "spans": [[35, 40], [45, 55]]}
