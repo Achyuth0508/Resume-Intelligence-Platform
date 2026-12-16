@@ -1,0 +1,300 @@
+{"text": "Wrote a prototype in NestJS during the hackathon.", "spans": [[21, 27]]}
+{"text": "Introduced Astro to validate incoming data.", "spans": [[11, 16]]}
+{"text": "Stack - unix, Evidently, Beam", "spans": [[8, 12], [14, 23], [25, 29]]}
+{"text": "Maintained internal tooling written with Temporal.", "spans": [[41, 49]]}
+{"text": "Engineered a streaming platform on SolidJS and Beam.", "spans": [[35, 42], [47, 51]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Ported the analytics module to hive.", "spans": [[31, 35]]}
+{"text": "Evaluated SVM as an alternative to Guidance.", "spans": [[10, 13], [35, 43]]}
+{"text": "Ported the analytics module to LLMs.", "spans": [[31, 35]]}
+{"text": "Core competencies: Quarkus; Evidently; Nuxt", "spans": [[19, 26], [28, 37], [39, 43]]}
+{"text": "Introduced cache to validate incoming data.", "spans": [[11, 16]]}
+{"text": "Evaluated InfluxDB as an alternative to BERT.", "spans": [[10, 18], [40, 44]]}
+{"text": "Our team standardised on dask for all new services.", "spans": [[25, 29]]}
+{"text": "Reduced build time by moving to Express.js.", "spans": [[32, 42]]}
+{"text": "Reduced build time by moving to InfluxDB.", "spans": [[32, 40]]}
+{"text": "Ported the analytics module to Hono.", "spans": [[31, 35]]}
+{"text": "Stack - nuxt, Great Expectations, node js", "spans": [[8, 12], [14, 32], [34, 41]]}
+{"text": "Shipped features using Flink together with Vue.js.", "spans": [[23, 28], [43, 49]]}
+{"text": "Maintained internal tooling written with word2vec.", "spans": [[41, 49]]}
+{"text": "Maintained internal tooling written with f1-score.", "spans": [[41, 49]]}
+{"text": "Wrote a prototype in Hono during the hackathon.", "spans": [[21, 25]]}
+{"text": "Reduced build time by moving to cv2.", "spans": [[32, 35]]}
+{"text": "Maintained internal tooling written with Gatsby.", "spans": [[41, 47]]}
+{"text": "Ported the analytics module to gRPC.", "spans": [[31, 35]]}
+{"text": "Evaluated CUDA as an alternative to microsoft azure.", "spans": [[10, 14], [36, 51]]}
+{"text": "Maintained internal tooling written with Unit Testing.", "spans": [[41, 53]]}
+{"text": "Stack - Dask, llama index, Astro", "spans": [[8, 12], [14, 25], [27, 32]]}
+{"text": "Introduced Evidently to validate incoming data.", "spans": [[11, 20]]}
+{"text": "Our team standardised on function calling for all new services.", "spans": [[25, 41]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Shipped features using Qwik together with vLLM.", "spans": [[23, 27], [42, 46]]}
+{"text": "Gained practical experience in timescaledb.", "spans": [[31, 42]]}
+{"text": "Core competencies: Temporal; NestJS; faster r-cnn", "spans": [[19, 27], [29, 35], [37, 49]]}
+{"text": "Our team standardised on Unsupervised Learning for all new services.", "spans": [[25, 46]]}
+{"text": "Reduced build time by moving to Beam.", "spans": [[32, 36]]}
+{"text": "Ported the analytics module to ScyllaDB.", "spans": [[31, 39]]}
+{"text": "Maintained internal tooling written with Pulsar.", "spans": [[41, 47]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Wrote a prototype in LanceDB during the hackathon.", "spans": [[21, 28]]}
+{"text": "Engineered a streaming platform on unix and Quarkus.", "spans": [[35, 39], [44, 51]]}
+{"text": "Gained practical experience in Micronaut.", "spans": [[31, 40]]}
+{"text": "Our team standardised on NATS for all new services.", "spans": [[25, 29]]}
+{"text": "Ported the analytics module to Ollama.", "spans": [[31, 37]]}
+{"text": "Stack - unix, CockroachDB, Hono", "spans": [[8, 12], [14, 25], [27, 31]]}
+{"text": "Our team standardised on Hono for all new services.", "spans": [[25, 29]]}
+{"text": "Engineered a streaming platform on nats and Astro.", "spans": [[35, 39], [44, 49]]}
+{"text": "Our team standardised on Statistics for all new services.", "spans": [[25, 35]]}
+{"text": "Evaluated Feast as an alternative to vLLM.", "spans": [[10, 15], [37, 41]]}
+{"text": "Shipped features using Hono together with unix.", "spans": [[23, 27], [42, 46]]}
+{"text": "Wrote a prototype in pulsar during the hackathon.", "spans": [[21, 27]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Shipped features using Feast together with NATS.", "spans": [[23, 28], [43, 47]]}
+{"text": "Reduced build time by moving to LanceDB.", "spans": [[32, 39]]}
+{"text": "Our team standardised on Hono for all new services.", "spans": [[25, 29]]}
+{"text": "Reduced build time by moving to Nuxt.", "spans": [[32, 36]]}
+{"text": "Ported the analytics module to Machine Translation.", "spans": [[31, 50]]}
+{"text": "Engineered a streaming platform on Druid and Evidently.", "spans": [[35, 40], [45, 54]]}
+{"text": "Our team standardised on socket.io for all new services.", "spans": [[25, 34]]}
+{"text": "Ported the analytics module to recommendation systems.", "spans": [[31, 53]]}
+{"text": "Stack - Modin, LanceDB, Quarkus", "spans": [[8, 13], [15, 22], [24, 31]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Shipped features using Streamlit together with TimescaleDB.", "spans": [[23, 32], [47, 58]]}
+{"text": "Wrote a prototype in ScyllaDB during the hackathon.", "spans": [[21, 29]]}
+{"text": "Reduced build time by moving to Pulsar.", "spans": [[32, 38]]}
+{"text": "Evaluated microsoft azure as an alternative to asr.", "spans": [[10, 25], [47, 50]]}
+{"text": "Ported the analytics module to yolo.", "spans": [[31, 35]]}
+{"text": "Maintained internal tooling written with onnx runtime.", "spans": [[41, 53]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Evaluated Quarkus as an alternative to flink.", "spans": [[10, 17], [39, 44]]}
+{"text": "Our team standardised on DSPy for all new services.", "spans": [[25, 29]]}
+{"text": "Gained practical experience in Unsupervised Learning.", "spans": [[31, 52]]}
+{"text": "Gained practical experience in Micronaut.", "spans": [[31, 40]]}
+{"text": "Maintained internal tooling written with onnx runtime.", "spans": [[41, 53]]}
+{"text": "Core competencies: Modin; python3; Pulsar", "spans": [[19, 24], [26, 33], [35, 41]]}
+{"text": "Gained practical experience in Ktor.", "spans": [[31, 35]]}
+{"text": "Gained practical experience in Beam.", "spans": [[31, 35]]}
+{"text": "Ported the analytics module to Modin.", "spans": [[31, 36]]}
+{"text": "Engineered a streaming platform on SolidJS and function calling.", "spans": [[35, 42], [47, 63]]}
+{"text": "Evaluated Dask as an alternative to lancedb.", "spans": [[10, 14], [36, 43]]}
+{"text": "Gained practical experience in DSPy.", "spans": [[31, 35]]}
+{"text": "Introduced Qwik to validate incoming data.", "spans": [[11, 15]]}
+{"text": "Our team standardised on Modin for all new services.", "spans": [[25, 30]]}
+{"text": "Ported the analytics module to Pulsar.", "spans": [[31, 37]]}
+{"text": "Ported the analytics module to finetuning.", "spans": [[31, 41]]}
+{"text": "Core competencies: Great Expectations; LanceDB; Micronaut", "spans": [[19, 37], [39, 46], [48, 57]]}
+{"text": "Core competencies: Temporal; TimescaleDB; Dask", "spans": [[19, 27], [29, 40], [42, 46]]}
+{"text": "Shipped features using Quarkus together with ollama.", "spans": [[23, 30], [45, 51]]}
+{"text": "Shipped features using Gatsby together with retrieval augmented generation.", "spans": [[23, 29], [44, 74]]}
+{"text": "Ported the analytics module to InfluxDB.", "spans": [[31, 39]]}
+{"text": "Evaluated RAG as an alternative to CockroachDB.", "spans": [[10, 13], [35, 46]]}
+{"text": "Stack - Quarkus, preprocessing, Quarkus", "spans": [[8, 15], [17, 30], [32, 39]]}
+{"text": "Ported the analytics module to Machine Translation.", "spans": [[31, 50]]}
+{"text": "Stack - Modin, InfluxDB, BERT", "spans": [[8, 13], [15, 23], [25, 29]]}
+{"text": "Core competencies: Modin; Temporal; Ktor", "spans": [[19, 24], [26, 34], [36, 40]]}
+{"text": "Engineered a streaming platform on Feast and Evidently.", "spans": [[35, 40], [45, 54]]}
+{"text": "Core competencies: Beam; feast; fine tuning", "spans": [[19, 23], [25, 30], [32, 43]]}
+{"text": "Wrote a prototype in message queue during the hackathon.", "spans": [[21, 34]]}
+{"text": "Gained practical experience in word embeddings.", "spans": [[31, 46]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Ported the analytics module to hono.", "spans": [[31, 35]]}
+{"text": "Shipped features using Flink together with vLLM.", "spans": [[23, 28], [43, 47]]}
+{"text": "Maintained internal tooling written with vLLM.", "spans": [[41, 45]]}
+{"text": "Wrote a prototype in Great Expectations during the hackathon.", "spans": [[21, 39]]}
+{"text": "Engineered a streaming platform on Express.js and LanceDB.", "spans": [[35, 45], [50, 57]]}
+{"text": "Shipped features using quarkus together with Flink.", "spans": [[23, 30], [45, 50]]}
+{"text": "Evaluated weaviate as an alternative to Micronaut.", "spans": [[10, 18], [40, 49]]}
+{"text": "Ported the analytics module to MLOps.", "spans": [[31, 36]]}
+{"text": "Stack - f1-score, microsoft azure, NATS", "spans": [[8, 16], [18, 33], [35, 39]]}
+{"text": "Our team standardised on restful for all new services.", "spans": [[25, 32]]}
+{"text": "Core competencies: message queue; CUDA; NestJS", "spans": [[19, 32], [34, 38], [40, 46]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Evaluated Quarkus as an alternative to pyspark.", "spans": [[10, 17], [39, 46]]}
+{"text": "Gained practical experience in Qwik.", "spans": [[31, 35]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Evaluated Hono as an alternative to Feast.", "spans": [[10, 14], [36, 41]]}
+{"text": "Evaluated llama index as an alternative to fine tuning.", "spans": [[10, 21], [43, 54]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Engineered a streaming platform on linear regression and Redux.", "spans": [[35, 52], [57, 62]]}
+{"text": "Ported the analytics module to word2vec.", "spans": [[31, 39]]}
+{"text": "Wrote a prototype in LLMs during the hackathon.", "spans": [[21, 25]]}
+{"text": "Our team standardised on Feast for all new services.", "spans": [[25, 30]]}
+{"text": "Shipped features using Logistic Regression together with Great Expectations.", "spans": [[23, 42], [57, 75]]}
+{"text": "Maintained internal tooling written with powerbi.", "spans": [[41, 48]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Our team standardised on Feast for all new services.", "spans": [[25, 30]]}
+{"text": "Ported the analytics module to CockroachDB.", "spans": [[31, 42]]}
+{"text": "Evaluated CockroachDB as an alternative to SolidJS.", "spans": [[10, 21], [43, 50]]}
+{"text": "Ported the analytics module to InfluxDB.", "spans": [[31, 39]]}
+{"text": "Stack - Temporal, lancedb, Ktor", "spans": [[8, 16], [18, 25], [27, 31]]}
+{"text": "Stack - Flink, support vector machines, CockroachDB", "spans": [[8, 13], [15, 38], [40, 51]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Engineered a streaming platform on lstms and Dask.", "spans": [[35, 40], [45, 49]]}
+{"text": "Shipped features using Modin together with cv2.", "spans": [[23, 28], [43, 46]]}
+{"text": "Core competencies: vLLM; Flink; cockroachdb", "spans": [[19, 23], [25, 30], [32, 43]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Evaluated word embeddings as an alternative to onnx runtime.", "spans": [[10, 25], [47, 59]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Ported the analytics module to InfluxDB.", "spans": [[31, 39]]}
+{"text": "Wrote a prototype in Gatsby during the hackathon.", "spans": [[21, 27]]}
+{"text": "Core competencies: Modin; DSPy; message queue", "spans": [[19, 24], [26, 30], [32, 45]]}
+{"text": "Stack - Gatsby, Druid, Guidance", "spans": [[8, 14], [16, 21], [23, 31]]}
+{"text": "Gained practical experience in vector database.", "spans": [[31, 46]]}
+{"text": "Gained practical experience in f1 score.", "spans": [[31, 39]]}
+{"text": "Introduced NestJS to validate incoming data.", "spans": [[11, 17]]}
+{"text": "Wrote a prototype in Redux during the hackathon.", "spans": [[21, 26]]}
+{"text": "Shipped features using recommendation systems together with LLMs.", "spans": [[23, 45], [60, 64]]}
+{"text": "Gained practical experience in Temporal.", "spans": [[31, 39]]}
+{"text": "Introduced Ktor to validate incoming data.", "spans": [[11, 15]]}
+{"text": "Ported the analytics module to Ollama.", "spans": [[31, 37]]}
+{"text": "Reduced build time by moving to Snowflake.", "spans": [[32, 41]]}
+{"text": "Ported the analytics module to Streamlit.", "spans": [[31, 40]]}
+{"text": "Ported the analytics module to Druid.", "spans": [[31, 36]]}
+{"text": "Shipped features using druid together with vLLM.", "spans": [[23, 28], [43, 47]]}
+{"text": "Shipped features using Astro together with Beam.", "spans": [[23, 28], [43, 47]]}
+{"text": "Core competencies: Micronaut; Streamlit; cpp", "spans": [[19, 28], [30, 39], [41, 44]]}
+{"text": "Ported the analytics module to LanceDB.", "spans": [[31, 38]]}
+{"text": "Evaluated flink as an alternative to Modin.", "spans": [[10, 15], [37, 42]]}
+{"text": "Wrote a prototype in Modin during the hackathon.", "spans": [[21, 26]]}
+{"text": "Ported the analytics module to hive.", "spans": [[31, 35]]}
+{"text": "Reduced build time by moving to object-oriented design.", "spans": [[32, 54]]}
+{"text": "Evaluated Micronaut as an alternative to retrieval augmented generation.", "spans": [[10, 19], [41, 71]]}
+{"text": "Reduced build time by moving to Flink.", "spans": [[32, 37]]}
+{"text": "Stack - Guidance, CockroachDB, LanceDB", "spans": [[8, 16], [18, 29], [31, 38]]}
+{"text": "Introduced BERT to validate incoming data.", "spans": [[11, 15]]}
+{"text": "Ported the analytics module to socket.io.", "spans": [[31, 40]]}
+{"text": "Ported the analytics module to RAG.", "spans": [[31, 34]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Wrote a prototype in Astro during the hackathon.", "spans": [[21, 26]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Engineered a streaming platform on Quarkus and algorithms.", "spans": [[35, 42], [47, 57]]}
+{"text": "Core competencies: Hono; NATS; RAG", "spans": [[19, 23], [25, 29], [31, 34]]}
+{"text": "Our team standardised on ticket classification for all new services.", "spans": [[25, 46]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Introduced Guidance to validate incoming data.", "spans": [[11, 19]]}
+{"text": "Core competencies: NestJS; xgboost; guidance", "spans": [[19, 25], [27, 34], [36, 44]]}
+{"text": "Our team standardised on LanceDB for all new services.", "spans": [[25, 32]]}
+{"text": "Shipped features using Evidently together with LanceDB.", "spans": [[23, 32], [47, 54]]}
+{"text": "Wrote a prototype in BERT during the hackathon.", "spans": [[21, 25]]}
+{"text": "Reduced build time by moving to Flink.", "spans": [[32, 37]]}
+{"text": "Reduced build time by moving to NestJS.", "spans": [[32, 38]]}
+{"text": "Engineered a streaming platform on microsoft azure and vector database.", "spans": [[35, 50], [55, 70]]}
+{"text": "Gained practical experience in lstms.", "spans": [[31, 36]]}
+{"text": "Core competencies: recommendation systems; vLLM; function calling", "spans": [[19, 41], [43, 47], [49, 65]]}
+{"text": "Gained practical experience in unet.", "spans": [[31, 35]]}
+{"text": "Evaluated Git as an alternative to guidance.", "spans": [[10, 13], [35, 43]]}
+{"text": "Shipped features using Pulsar together with LanceDB.", "spans": [[23, 29], [44, 51]]}
+{"text": "Reduced build time by moving to Astro.", "spans": [[32, 37]]}
+{"text": "Introduced Feast to validate incoming data.", "spans": [[11, 16]]}
+{"text": "Shipped features using Nuxt together with Modin.", "spans": [[23, 27], [42, 47]]}
+{"text": "Core competencies: DSPy; Flink; Astro", "spans": [[19, 23], [25, 30], [32, 37]]}
+{"text": "Evaluated linear regression as an alternative to NLP.", "spans": [[10, 27], [49, 52]]}
+{"text": "Evaluated scylladb as an alternative to Feast.", "spans": [[10, 18], [40, 45]]}
+{"text": "Wrote a prototype in NATS during the hackathon.", "spans": [[21, 25]]}
+{"text": "Maintained internal tooling written with DSPy.", "spans": [[41, 45]]}
+{"text": "Reduced build time by moving to lstms.", "spans": [[32, 37]]}
+{"text": "Our team standardised on Ollama for all new services.", "spans": [[25, 31]]}
+{"text": "Reduced build time by moving to vLLM.", "spans": [[32, 36]]}
+{"text": "Core competencies: RAG; retrieval augmented generation; astro", "spans": [[19, 22], [24, 54], [56, 61]]}
+{"text": "Stack - finetuning, NestJS, SVM", "spans": [[8, 18], [20, 26], [28, 31]]}
+{"text": "Engineered a streaming platform on Gatsby and Temporal.", "spans": [[35, 41], [46, 54]]}
+{"text": "Introduced fine tuning to validate incoming data.", "spans": [[11, 22]]}
+{"text": "Core competencies: vector database; Guidance; Quarkus", "spans": [[19, 34], [36, 44], [46, 53]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Maintained internal tooling written with Quarkus.", "spans": [[41, 48]]}
+{"text": "Ported the analytics module to RAG.", "spans": [[31, 34]]}
+{"text": "Shipped features using Gatsby together with postgres.", "spans": [[23, 29], [44, 52]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Reduced build time by moving to hive.", "spans": [[32, 36]]}
+{"text": "Core competencies: Great Expectations; NestJS; SolidJS", "spans": [[19, 37], [39, 45], [47, 54]]}
+{"text": "Evaluated Micronaut as an alternative to react js.", "spans": [[10, 19], [41, 49]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Core competencies: Great Expectations; Machine Translation; InfluxDB", "spans": [[19, 37], [39, 58], [60, 68]]}
+{"text": "Introduced node js to validate incoming data.", "spans": [[11, 18]]}
+{"text": "Evaluated Modin as an alternative to CockroachDB.", "spans": [[10, 15], [37, 48]]}
+{"text": "Core competencies: microsoft azure; SolidJS; Ollama", "spans": [[19, 34], [36, 43], [45, 51]]}
+{"text": "Gained practical experience in Druid.", "spans": [[31, 36]]}
+{"text": "Wrote a prototype in pyspark during the hackathon.", "spans": [[21, 28]]}
+{"text": "Wrote a prototype in gatsby during the hackathon.", "spans": [[21, 27]]}
+{"text": "Our team standardised on Flink for all new services.", "spans": [[25, 30]]}
+{"text": "Shipped features using ktor together with NATS.", "spans": [[23, 27], [42, 46]]}
+{"text": "Core competencies: vLLM; Ollama; flink", "spans": [[19, 23], [25, 31], [33, 38]]}
+{"text": "Engineered a streaming platform on Great Expectations and Hono.", "spans": [[35, 53], [58, 62]]}
+{"text": "Wrote a prototype in LLMs during the hackathon.", "spans": [[21, 25]]}
+{"text": "Our team standardised on cockroachdb for all new services.", "spans": [[25, 36]]}
+{"text": "Introduced linear regression to validate incoming data.", "spans": [[11, 28]]}
+{"text": "Evaluated Unit Testing as an alternative to LanceDB.", "spans": [[10, 22], [44, 51]]}
+{"text": "Reduced build time by moving to xgboost.", "spans": [[32, 39]]}
+{"text": "Gained practical experience in restful.", "spans": [[31, 38]]}
+{"text": "Our team standardised on Micronaut for all new services.", "spans": [[25, 34]]}
+{"text": "Shipped features using InfluxDB together with algorithms.", "spans": [[23, 31], [46, 56]]}
+{"text": "Ported the analytics module to Beam.", "spans": [[31, 35]]}
+{"text": "Ported the analytics module to Dask.", "spans": [[31, 35]]}
+{"text": "Introduced Ollama to validate incoming data.", "spans": [[11, 17]]}
+{"text": "Stack - DSPy, Astro, git", "spans": [[8, 12], [14, 19], [21, 24]]}
+{"text": "Engineered a streaming platform on Qwik and reactjs.", "spans": [[35, 39], [44, 51]]}
+{"text": "Gained practical experience in fine tuning.", "spans": [[31, 42]]}
+{"text": "Maintained internal tooling written with Pulsar.", "spans": [[41, 47]]}
+{"text": "Gained practical experience in Pulsar.", "spans": [[31, 37]]}
+{"text": "Wrote a prototype in weaviate during the hackathon.", "spans": [[21, 29]]}
+{"text": "Stack - node js, NestJS, Beam", "spans": [[8, 15], [17, 23], [25, 29]]}
+{"text": "Wrote a prototype in Great Expectations during the hackathon.", "spans": [[21, 39]]}
+{"text": "Gained practical experience in Hono.", "spans": [[31, 35]]}
+{"text": "Shipped features using Pulsar together with stable diffusion.", "spans": [[23, 29], [44, 60]]}
+{"text": "Maintained internal tooling written with vector database.", "spans": [[41, 56]]}
+{"text": "Ported the analytics module to Machine Translation.", "spans": [[31, 50]]}
+{"text": "Reduced build time by moving to node js.", "spans": [[32, 39]]}
+{"text": "Introduced Ktor to validate incoming data.", "spans": [[11, 15]]}
+{"text": "Evaluated Ollama as an alternative to CockroachDB.", "spans": [[10, 16], [38, 49]]}
+{"text": "Stack - xgboost, gatsby, Beam", "spans": [[8, 15], [17, 23], [25, 29]]}
+{"text": "Engineered a streaming platform on SolidJS and LanceDB.", "spans": [[35, 42], [47, 54]]}
+{"text": "Presented quarterly results to senior leadership.", "spans": []}
+{"text": "Evaluated Modin as an alternative to BERT.", "spans": [[10, 15], [37, 41]]}
+{"text": "Ported the analytics module to preprocessing.", "spans": [[31, 44]]}
+{"text": "Ported the analytics module to Nuxt.", "spans": [[31, 35]]}
+{"text": "Introduced TimescaleDB to validate incoming data.", "spans": [[11, 22]]}
+{"text": "Gained practical experience in Great Expectations.", "spans": [[31, 49]]}
+{"text": "Wrote a prototype in Gatsby during the hackathon.", "spans": [[21, 27]]}
+{"text": "Evaluated DSPy as an alternative to Great Expectations.", "spans": [[10, 14], [36, 54]]}
+{"text": "Engineered a streaming platform on RAG and vector database.", "spans": [[35, 38], [43, 58]]}
+{"text": "Reduced build time by moving to vector database.", "spans": [[32, 47]]}
+{"text": "Maintained internal tooling written with Ktor.", "spans": [[41, 45]]}
+{"text": "Core competencies: Ollama; llms; pyspark", "spans": [[19, 25], [27, 31], [33, 40]]}
+{"text": "Introduced Evidently to validate incoming data.", "spans": [[11, 20]]}
+{"text": "Shipped features using vector database together with nuxt.", "spans": [[23, 38], [53, 57]]}
+{"text": "Core competencies: algorithms; powerbi; Gatsby", "spans": [[19, 29], [31, 38], [40, 46]]}
+{"text": "Stack - SVM, Streamlit, Flink", "spans": [[8, 11], [13, 22], [24, 29]]}
+{"text": "Engineered a streaming platform on asr and finetuning.", "spans": [[35, 38], [43, 53]]}
+{"text": "Stack - SolidJS, NATS, data pipeline", "spans": [[8, 15], [17, 21], [23, 36]]}
+{"text": "Evaluated retrieval augmented generation as an alternative to postgres.", "spans": [[10, 40], [62, 70]]}
+{"text": "Reduced build time by moving to Pulsar.", "spans": [[32, 38]]}
+{"text": "Reduced build time by moving to InfluxDB.", "spans": [[32, 40]]}
+{"text": "Wrote a prototype in Machine Translation during the hackathon.", "spans": [[21, 40]]}
+{"text": "Ported the analytics module to Astro.", "spans": [[31, 36]]}
+{"text": "Core competencies: word embeddings; faster r-cnn; xgboost", "spans": [[19, 34], [36, 48], [50, 57]]}
+{"text": "Ported the analytics module to Great Expectations.", "spans": [[31, 49]]}
+{"text": "Collaborated with stakeholders to define requirements.", "spans": []}
+{"text": "Gained practical experience in vector database.", "spans": [[31, 46]]}
+{"text": "Stack - react js, Quarkus, postgres", "spans": [[8, 16], [18, 25], [27, 35]]}
+{"text": "Maintained internal tooling written with cache.", "spans": [[41, 46]]}
+{"text": "Maintained internal tooling written with LanceDB.", "spans": [[41, 48]]}
+{"text": "Evaluated node js as an alternative to postgres.", "spans": [[10, 17], [39, 47]]}
+{"text": "Evaluated NATS as an alternative to RAG.", "spans": [[10, 14], [36, 39]]}
+{"text": "Introduced object-oriented design to validate incoming data.", "spans": [[11, 33]]}
+{"text": "Evaluated Ktor as an alternative to Hono.", "spans": [[10, 14], [36, 40]]}
+{"text": "Reduced build time by moving to Great Expectations.", "spans": [[32, 50]]}
+{"text": "Maintained internal tooling written with Hono.", "spans": [[41, 45]]}
+{"text": "Introduced micronaut to validate incoming data.", "spans": [[11, 20]]}
+{"text": "Strong analytical and problem solving skills.", "spans": []}
+{"text": "Passionate about building products people love.", "spans": []}
+{"text": "Evaluated Feast as an alternative to Microservices.", "spans": [[10, 15], [37, 50]]}
+{"text": "Gained practical experience in Evidently.", "spans": [[31, 40]]}
+{"text": "Shipped features using TimescaleDB together with CockroachDB.", "spans": [[23, 34], [49, 60]]}
+{"text": "Wrote a prototype in SVM during the hackathon.", "spans": [[21, 24]]}
+{"text": "Reduced build time by moving to NATS.", "spans": [[32, 36]]}
+{"text": "Engineered a streaming platform on Microservices and asyncio.", "spans": [[35, 48], [53, 60]]}
+{"text": "Maintained internal tooling written with SolidJS.", "spans": [[41, 48]]}
+{"text": "Ported the analytics module to InfluxDB.", "spans": [[31, 39]]}

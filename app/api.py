@@ -1,87 +1,78 @@
-import os
-import tempfile
-import traceback
-from fastapi import FastAPI, UploadFile, File, Form, HTTPException
+import logging
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-from app.main import run_analysis
 
-app = FastAPI(title="Resume Intelligence API", version="2.0.0")
+from app.config import settings
+from app.nlp.pdf_extraction import DocumentError, extract_text_from_pdf_bytes, validate_pdf_bytes
+from app.pipeline import AnalysisService
+from app.schemas import AnalysisResponse, HealthResponse
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+VERSION = "3.0.0"
 
-
-def make_serializable(obj):
-    if isinstance(obj, dict):
-        return {k: make_serializable(v) for k, v in obj.items()}
-    elif isinstance(obj, (list, tuple)):
-        return [make_serializable(item) for item in obj]
-    elif hasattr(obj, '__dict__'):
-        return make_serializable(obj.__dict__)
-    return obj
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+logger = logging.getLogger("resume_intelligence")
 
 
-@app.get("/health")
-async def health_check():
-    return {"status": "ok", "version": "2.0.0"}
+def create_app(service: AnalysisService | None = None) -> FastAPI:
+    @asynccontextmanager
+    async def lifespan(app: FastAPI):
+        app.state.service = service or AnalysisService(settings)
+        if service is None and settings.preload_models:
+            await run_in_threadpool(app.state.service.warm_up)
+        yield
 
+    app = FastAPI(title="Resume Intelligence API", version=VERSION, lifespan=lifespan)
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=settings.cors_origins,
+        allow_credentials=False,
+        allow_methods=["GET", "POST"],
+        allow_headers=["Content-Type"],
+    )
 
-@app.post("/analyze")
-async def analyze_resume(
-    file: UploadFile = File(...),
-    jd_text: str = Form(default=None),
-    skip_semantic: bool = Form(default=False),
-    skip_ai: bool = Form(default=False),
-):
-    if not file.filename.lower().endswith('.pdf'):
-        raise HTTPException(status_code=400, detail="File must be a PDF")
-    
-    with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp_file:
-        contents = await file.read()
-        tmp_file.write(contents)
-        tmp_path = tmp_file.name
-    
-    try:
-        report = run_analysis(
-            pdf_path=tmp_path,
-            jd_text=jd_text.strip() if jd_text and jd_text.strip() else None,
-            skip_semantic=skip_semantic,
-            skip_ai=skip_ai,
+    @app.exception_handler(DocumentError)
+    async def document_error_handler(_: Request, exc: DocumentError):
+        return JSONResponse(status_code=422, content={"detail": str(exc)})
+
+    @app.get("/api/health", response_model=HealthResponse)
+    def health(request: Request) -> HealthResponse:
+        svc: AnalysisService = request.app.state.service
+        return HealthResponse(
+            status="ok",
+            version=VERSION,
+            embedding_model=settings.embedding_model,
+            embedding_model_loaded=svc.embedder_loaded,
+            role_model=settings.role_classifier,
+            llm_configured=svc.insights.enabled,
+            taxonomy_size=len(svc.taxonomy),
         )
-        
-        serializable_report = make_serializable(report)
-        return JSONResponse(content=serializable_report, status_code=200)
-    
-    except ValueError as e:
-        raise HTTPException(status_code=400, detail=f"Invalid resume: {str(e)}")
-    except Exception as e:
-        traceback.print_exc()
-        error_msg = str(e)
-        if "GEMINI" in error_msg.upper():
-            return JSONResponse(
-                content={
-                    "error": "AI analysis unavailable",
-                    "message": "Gemini API error - other analysis completed",
-                    "status": "partial_success"
-                },
-                status_code=206
-            )
-        raise HTTPException(status_code=500, detail=error_msg)
-    
-    finally:
-        if os.path.exists(tmp_path):
-            try:
-                os.remove(tmp_path)
-            except:
-                pass
+
+    @app.post("/api/analyze", response_model=AnalysisResponse)
+    async def analyze(
+        request: Request,
+        file: UploadFile = File(...),
+        jd_text: str | None = Form(default=None),
+        use_llm: bool = Form(default=True),
+    ) -> AnalysisResponse:
+        if jd_text and len(jd_text) > settings.max_jd_chars:
+            raise HTTPException(status_code=422, detail=f"The job description exceeds {settings.max_jd_chars} characters.")
+        data = await file.read(settings.max_upload_bytes + 1)
+        validate_pdf_bytes(data, settings.max_upload_bytes)
+        text = await run_in_threadpool(extract_text_from_pdf_bytes, data, settings.max_pdf_pages)
+        svc: AnalysisService = request.app.state.service
+        try:
+            result = await run_in_threadpool(svc.analyze, text, jd_text, use_llm)
+        except Exception:
+            logger.exception("Analysis failed")
+            raise HTTPException(status_code=500, detail="Analysis failed due to an internal error.")
+        logger.info("Analysed resume (%d chars, jd=%s) in %d ms", len(text), bool(jd_text), result.meta.processing_ms)
+        return result
+
+    return app
 
 
-if __name__ == "__main__":
-    import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+app = create_app()

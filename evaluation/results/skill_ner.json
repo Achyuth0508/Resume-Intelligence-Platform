@@ -1,0 +1,279 @@
+{
+  "model": "distilbert-base-cased fine-tuned for BIO skill tagging",
+  "training_report": {
+    "base_model": "distilbert-base-cased",
+    "device": "cpu",
+    "epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 5e-05,
+    "train_size": 4000,
+    "val_size": 400,
+    "training_seconds": 737.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1995,
+        "val": {
+          "precision": 0.9983,
+          "recall": 0.9983,
+          "f1": 0.9983,
+          "tp": 579,
+          "fp": 1,
+          "fn": 1
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0014,
+        "val": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 580,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0003,
+        "val": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 580,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    ],
+    "selected_by": "best validation span F1"
+  },
+  "span_level_synthetic": {
+    "test_seen_skills": {
+      "size": 300,
+      "rules": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "ner": {
+        "precision": 0.785,
+        "recall": 0.9879,
+        "f1": 0.8749
+      },
+      "hybrid": {
+        "precision": 0.7946,
+        "recall": 1.0,
+        "f1": 0.8856
+      }
+    },
+    "test_unseen_skills": {
+      "size": 300,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.3744,
+        "f1": 0.5448,
+        "recall_on_skills_outside_taxonomy": 0.0,
+        "skills_outside_taxonomy": 243
+      },
+      "ner": {
+        "precision": 0.7652,
+        "recall": 0.993,
+        "f1": 0.8644,
+        "recall_on_skills_outside_taxonomy": 0.9959,
+        "skills_outside_taxonomy": 243
+      },
+      "hybrid": {
+        "precision": 0.7702,
+        "recall": 0.9977,
+        "f1": 0.8693,
+        "recall_on_skills_outside_taxonomy": 0.9959,
+        "skills_outside_taxonomy": 243
+      }
+    }
+  },
+  "handwritten_canonical": {
+    "size": 40,
+    "note": "NER spans are normalised to canonical names via the taxonomy; spans outside the taxonomy count as false positives here because gold labels only contain taxonomy skills. NER has no negation handling.",
+    "rules": {
+      "precision": 0.9688,
+      "recall": 0.9588,
+      "f1": 0.9637
+    },
+    "ner": {
+      "precision": 0.699,
+      "recall": 0.7423,
+      "f1": 0.72
+    },
+    "hybrid": {
+      "precision": 0.8611,
+      "recall": 0.9588,
+      "f1": 0.9073
+    },
+    "ner_disagreements": [
+      {
+        "text": "Built a REST API in Go with PostgreSQL and Redis caching.",
+        "gold": [
+          "Caching",
+          "Go",
+          "PostgreSQL",
+          "REST APIs",
+          "Redis"
+        ],
+        "ner": [
+          "Go",
+          "PostgreSQL",
+          "REST",
+          "Redis caching"
+        ],
+        "rules": [
+          "Caching",
+          "Go",
+          "PostgreSQL",
+          "REST APIs",
+          "Redis"
+        ]
+      },
+      {
+        "text": "Good communicator with strong GitHub contributions to open source.",
+        "gold": [],
+        "ner": [
+          "GitHub"
+        ],
+        "rules": []
+      },
+      {
+        "text": "Fine-tuned BERT using Hugging Face Transformers and PyTorch for intent classification.",
+        "gold": [
+          "BERT",
+          "Fine-tuning",
+          "Hugging Face",
+          "PyTorch",
+          "Text Classification"
+        ],
+        "ner": [
+          "BER",
+          "Hugging Face",
+          "PyTorch"
+        ],
+        "rules": [
+          "BERT",
+          "Fine-tuning",
+          "Hugging Face",
+          "PyTorch",
+          "Text Classification"
+        ]
+      },
+      {
+        "text": "No experience with Kubernetes yet, but deployed services with Docker Compose.",
+        "gold": [
+          "Docker"
+        ],
+        "ner": [
+          "Docker",
+          "Kubernetes"
+        ],
+        "rules": [
+          "Docker"
+        ]
+      },
+      {
+        "text": "Currently learning Rust and exploring systems programming.",
+        "gold": [],
+        "ner": [
+          "Rust",
+          "exploring systems programming"
+        ],
+        "rules": []
+      },
+      {
+        "text": "Implemented a retrieval-augmented generation chatbot with LangChain and a FAISS vector store.",
+        "gold": [
+          "LangChain",
+          "RAG",
+          "Vector Databases"
+        ],
+        "ner": [
+          "FAISS vector store",
+          "LangChain",
+          "RAG"
+        ],
+        "rules": [
+          "LangChain",
+          "RAG",
+          "Vector Databases"
+        ]
+      },
+      {
+        "text": "Analysed sales data in Excel with pivot tables and built a Power BI dashboard.",
+        "gold": [
+          "Data Visualization",
+          "Excel",
+          "Power BI"
+        ],
+        "ner": [
+          "Excel",
+          "Power BI"
+        ],
+        "rules": [
+          "Data Visualization",
+          "Excel",
+          "Power BI"
+        ]
+      },
+      {
+        "text": "Trained a YOLOv8 object detector with OpenCV preprocessing for traffic monitoring.",
+        "gold": [
+          "Object Detection",
+          "OpenCV"
+        ],
+        "ner": [
+          "OpenCV preprocessing",
+          "YOLOv8 object"
+        ],
+        "rules": [
+          "Data Cleaning",
+          "Object Detection",
+          "OpenCV"
+        ]
+      },
+      {
+        "text": "Responsible for writing unit tests with pytest and setting up GitHub Actions CI.",
+        "gold": [
+          "CI/CD",
+          "Unit Testing"
+        ],
+        "ner": [
+          "GitHub Actions CI",
+          "Unit Testing",
+          "unit"
+        ],
+        "rules": [
+          "CI/CD",
+          "Unit Testing"
+        ]
+      },
+      {
+        "text": "Built a Spring Boot microservice with JWT authentication and MySQL.",
+        "gold": [
+          "Authentication",
+          "Microservices",
+          "MySQL",
+          "Spring Boot"
+        ],
+        "ner": [
+          "JWT authentication",
+          "MySQL",
+          "Spring Boot"
+        ],
+        "rules": [
+          "Authentication",
+          "Microservices",
+          "MySQL",
+          "Spring Boot"
+        ]
+      }
+    ]
+  }
+}

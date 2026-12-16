@@ -1,0 +1,229 @@
+{
+  "dataset": "skill_extraction_eval.jsonl",
+  "sentences": 40,
+  "gold_mentions": 97,
+  "metric": "micro-averaged over skill sets per sentence",
+  "results": {
+    "naive": {
+      "description": "Case-insensitive substring match on canonical names (original approach)",
+      "precision": 0.4188,
+      "recall": 0.6907,
+      "f1": 0.5214,
+      "tp": 67,
+      "fp": 93,
+      "fn": 30,
+      "example_errors": [
+        {
+          "text": "Built a REST API in Go with PostgreSQL and Redis caching.",
+          "false_positives": [
+            "C",
+            "R",
+            "SQL"
+          ],
+          "false_negatives": [
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Good communicator with strong GitHub contributions to open source.",
+          "false_positives": [
+            "C",
+            "Git",
+            "Go",
+            "R"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Languages: Python, Java, JavaScript, C++, C#",
+          "false_positives": [
+            "C",
+            "R"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Fine-tuned BERT using Hugging Face Transformers and PyTorch for intent classification.",
+          "false_positives": [
+            "C",
+            "Classification",
+            "R",
+            "Transformers"
+          ],
+          "false_negatives": [
+            "Fine-tuning",
+            "Text Classification"
+          ]
+        },
+        {
+          "text": "No experience with Kubernetes yet, but deployed services with Docker Compose.",
+          "false_positives": [
+            "C",
+            "Kubernetes",
+            "R"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Currently learning Rust and exploring systems programming.",
+          "false_positives": [
+            "C",
+            "R",
+            "Rust"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Worked in the R&D team on reactive UI components.",
+          "false_positives": [
+            "C",
+            "R",
+            "React"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Tools: sklearn, k8s, Postgres, ReactJS, NodeJS",
+          "false_positives": [
+            "C",
+            "R"
+          ],
+          "false_negatives": [
+            "Kubernetes",
+            "Node.js",
+            "PostgreSQL",
+            "Scikit-learn"
+          ]
+        }
+      ]
+    },
+    "dictionary": {
+      "description": "Word-boundary match on names and aliases, normalised to canonical skills",
+      "precision": 0.8624,
+      "recall": 0.9691,
+      "f1": 0.9126,
+      "tp": 94,
+      "fp": 15,
+      "fn": 3,
+      "example_errors": [
+        {
+          "text": "Fine-tuned BERT using Hugging Face Transformers and PyTorch for intent classification.",
+          "false_positives": [
+            "Classification",
+            "Transformers"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "No experience with Kubernetes yet, but deployed services with Docker Compose.",
+          "false_positives": [
+            "Kubernetes"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Currently learning Rust and exploring systems programming.",
+          "false_positives": [
+            "Rust"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Worked in the R&D team on reactive UI components.",
+          "false_positives": [
+            "R"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Trained a YOLOv8 object detector with OpenCV preprocessing for traffic monitoring.",
+          "false_positives": [
+            "Data Cleaning"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Developed a Next.js frontend styled with Tailwind CSS and deployed it on Vercel.",
+          "false_positives": [
+            "JavaScript"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Ran A/B tests and hypothesis testing to evaluate pricing experiments.",
+          "false_positives": [
+            "Unit Testing"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Scored an A in the course and wrote a report on R&D spending.",
+          "false_positives": [
+            "R"
+          ],
+          "false_negatives": []
+        }
+      ]
+    },
+    "contextual": {
+      "description": "Dictionary + case rules for ambiguous names, section restrictions, overlap resolution and negation/aspiration filtering",
+      "precision": 0.9688,
+      "recall": 0.9588,
+      "f1": 0.9637,
+      "tp": 93,
+      "fp": 3,
+      "fn": 4,
+      "example_errors": [
+        {
+          "text": "Trained a YOLOv8 object detector with OpenCV preprocessing for traffic monitoring.",
+          "false_positives": [
+            "Data Cleaning"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "I have never used TensorFlow, though I know PyTorch well.",
+          "false_positives": [],
+          "false_negatives": [
+            "PyTorch"
+          ]
+        },
+        {
+          "text": "Wrote a multithreaded web crawler in Java using object-oriented design.",
+          "false_positives": [],
+          "false_negatives": [
+            "Concurrency"
+          ]
+        },
+        {
+          "text": "Built a JavaScript game; no Java involved.",
+          "false_positives": [
+            "Java"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Go-getter who thrives in fast-paced teams.",
+          "false_positives": [
+            "Go"
+          ],
+          "false_negatives": []
+        },
+        {
+          "text": "Cleaned and preprocessed survey data with pandas and NumPy before EDA.",
+          "false_positives": [],
+          "false_negatives": [
+            "Data Cleaning"
+          ]
+        },
+        {
+          "text": "Set up Kafka consumers and RabbitMQ queues for asynchronous processing.",
+          "false_positives": [],
+          "false_negatives": [
+            "Concurrency"
+          ]
+        }
+      ]
+    }
+  }
+}

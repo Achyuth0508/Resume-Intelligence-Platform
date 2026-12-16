@@ -1,0 +1,400 @@
+{"text": "Led the adoption of Symfony across three teams.", "spans": [[20, 27]]}
+{"text": "Experienced in neural network, Flutter and chroma.", "spans": [[15, 29], [31, 38], [43, 49]]}
+{"text": "Led the adoption of llm agents across three teams.", "spans": [[20, 30]]}
+{"text": "Languages: Rust, Deno", "spans": [[11, 15], [17, 21]]}
+{"text": "Contributed bug fixes to the helm open source project.", "spans": [[29, 33]]}
+{"text": "Received the best outgoing student award.", "spans": []}
+{"text": "Integrated fine tuned into the existing Image Segmentation backend.", "spans": [[11, 21], [40, 58]]}
+{"text": "Monitored production systems with elt.", "spans": [[34, 37]]}
+{"text": "Created a chatbot powered by authorization and text analytics.", "spans": [[29, 42], [47, 61]]}
+{"text": "Prefect developer with two internships.", "spans": [[0, 7]]}
+{"text": "Automated testing with TF-IDF and statistical analysis.", "spans": [[23, 29], [34, 54]]}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Tech stack: Actix / JAX / Linkerd", "spans": [[12, 17], [20, 23], [26, 33]]}
+{"text": "Deployed the application with hf transformers on Ansible.", "spans": [[30, 45], [49, 56]]}
+{"text": "Technologies used: Keras and numpy.", "spans": [[19, 24], [29, 34]]}
+{"text": "Organised a national level technical symposium.", "spans": []}
+{"text": "Hands-on with qa system and Ansible.", "spans": [[14, 23], [28, 35]]}
+{"text": "wandb developer with two internships.", "spans": [[0, 5]]}
+{"text": "Analysed logs stored in chroma.", "spans": [[24, 30]]}
+{"text": "Volunteered at the local animal shelter on weekends.", "spans": []}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Tools: spaCy, Go, fine tuned", "spans": [[7, 12], [14, 16], [18, 28]]}
+{"text": "Organised a national level technical symposium.", "spans": []}
+{"text": "Migrated the legacy system from llama-index to vertex ai.", "spans": [[32, 43], [47, 56]]}
+{"text": "Replaced hyperparameter tuning with Rust, reducing costs by 25%.", "spans": [[9, 30], [36, 40]]}
+{"text": "Designed dashboards in Svelte for the sales team.", "spans": [[23, 29]]}
+{"text": "Implemented caching with opinion mining to cut latency by 40%.", "spans": [[25, 39]]}
+{"text": "Familiar with bag-of-words.", "spans": [[14, 26]]}
+{"text": "Analysed logs stored in JavaScript.", "spans": [[24, 34]]}
+{"text": "Monitored production systems with Sentiment Analysis.", "spans": [[34, 52]]}
+{"text": "Frameworks - vlookup | authorization | rnns", "spans": [[13, 20], [23, 36], [39, 43]]}
+{"text": "Configured Vault for secrets management.", "spans": [[11, 16]]}
+{"text": "Graduated with distinction in 2024.", "spans": []}
+{"text": "Experimented with springboot for hyperparameter search.", "spans": [[18, 28]]}
+{"text": "Frameworks - concurrency | gru | yolov5", "spans": [[13, 24], [27, 30], [33, 39]]}
+{"text": "Tools: asynchronous programming, tdd, sass", "spans": [[7, 31], [33, 36], [38, 42]]}
+{"text": "Experimented with Object Detection for hyperparameter search.", "spans": [[18, 34]]}
+{"text": "Benchmarked segmentation against restful apis for throughput.", "spans": [[12, 24], [33, 45]]}
+{"text": "Wrote data transformations in GCP.", "spans": [[30, 33]]}
+{"text": "Contributed bug fixes to the model deployment open source project.", "spans": [[29, 45]]}
+{"text": "Set up Polars for continuous deployment.", "spans": [[7, 13]]}
+{"text": "Migrated the legacy system from JAX to data preprocessing.", "spans": [[32, 35], [39, 57]]}
+{"text": "Served models via openai api behind an API gateway.", "spans": [[18, 28]]}
+{"text": "Matplotlib developer with two internships.", "spans": [[0, 10]]}
+{"text": "Used Exploratory Data Analysis, Speech Recognition and gpt for model development.", "spans": [[5, 30], [32, 50], [55, 58]]}
+{"text": "Technologies used: Ansible and ipython.", "spans": [[19, 26], [31, 38]]}
+{"text": "Served models via ubuntu behind an API gateway.", "spans": [[18, 24]]}
+{"text": "Familiar with Storybook.", "spans": [[14, 23]]}
+{"text": "Served models via Plotly behind an API gateway.", "spans": [[18, 24]]}
+{"text": "Deployed the application with Gradio on MinIO.", "spans": [[30, 36], [40, 45]]}
+{"text": "Languages: wandb, tdd", "spans": [[11, 16], [18, 21]]}
+{"text": "Integrated Kong into the existing django rest framework backend.", "spans": [[11, 15], [34, 55]]}
+{"text": "Trained models with spacy and tracked experiments in SQLite.", "spans": [[20, 25], [53, 59]]}
+{"text": "Configured react.js for secrets management.", "spans": [[11, 19]]}
+{"text": "Used prefect, gan and Playwright for model development.", "spans": [[5, 12], [14, 17], [22, 32]]}
+{"text": "Automated testing with Sinatra and Fine-tuning.", "spans": [[23, 30], [35, 46]]}
+{"text": "Frameworks - tensorflow2 | MongoDB | unittest", "spans": [[13, 24], [27, 34], [37, 45]]}
+{"text": "Developed REST services using helm and Data Structures and Algorithms.", "spans": [[30, 34], [39, 69]]}
+{"text": "Led the adoption of Celery across three teams.", "spans": [[20, 26]]}
+{"text": "Indexed documents in llama for semantic search.", "spans": [[21, 26]]}
+{"text": "Refactored the Speech Recognition codebase to improve maintainability.", "spans": [[15, 33]]}
+{"text": "Refactored the Ruby on Rails codebase to improve maintainability.", "spans": [[15, 28]]}
+{"text": "Refactored the speech-to-text codebase to improve maintainability.", "spans": [[15, 29]]}
+{"text": "Created a chatbot powered by Scikit-learn and psql.", "spans": [[29, 41], [46, 50]]}
+{"text": "Prototyped a recommendation engine in a/b testing.", "spans": [[38, 49]]}
+{"text": "Set up dsa for continuous deployment.", "spans": [[7, 10]]}
+{"text": "Wrote data transformations in sinatra.", "spans": [[30, 37]]}
+{"text": "Monitored production systems with ETL.", "spans": [[34, 37]]}
+{"text": "Express interest in mentoring juniors.", "spans": []}
+{"text": "Tech stack: Fine-tuning / advanced excel / Pulumi", "spans": [[12, 23], [26, 40], [43, 49]]}
+{"text": "Contributed bug fixes to the nodejs open source project.", "spans": [[29, 35]]}
+{"text": "Set up SQLite for continuous deployment.", "spans": [[7, 13]]}
+{"text": "Automated testing with Supabase and neural network.", "spans": [[23, 31], [36, 50]]}
+{"text": "Built a oauth2 pipeline to process customer data.", "spans": [[8, 14]]}
+{"text": "Built the frontend in supervised learning with arima for state management.", "spans": [[22, 41], [47, 52]]}
+{"text": "Monitored production systems with distributed systems.", "spans": [[34, 53]]}
+{"text": "Designed dashboards in Laravel for the sales team.", "spans": [[23, 30]]}
+{"text": "Hands-on with Polars and DynamoDB.", "spans": [[14, 20], [25, 33]]}
+{"text": "Automated testing with data wrangling and es6.", "spans": [[23, 37], [42, 45]]}
+{"text": "Prototyped a recommendation engine in Go.", "spans": [[38, 40]]}
+{"text": "Graduated with distinction in 2024.", "spans": []}
+{"text": "Created a chatbot powered by Gin and tool calling.", "spans": [[29, 32], [37, 49]]}
+{"text": "Scaled the Prometheus cluster to handle peak traffic.", "spans": [[11, 21]]}
+{"text": "Indexed documents in data preprocessing for semantic search.", "spans": [[21, 39]]}
+{"text": "Received the best outgoing student award.", "spans": []}
+{"text": "Deployed the application with Celery on dagster.", "spans": [[30, 36], [40, 47]]}
+{"text": "Deployed the application with JAX on DBMS.", "spans": [[30, 33], [37, 41]]}
+{"text": "Visualised metrics using oops.", "spans": [[25, 29]]}
+{"text": "Deployed the application with Istio on Hugging Face.", "spans": [[30, 35], [39, 51]]}
+{"text": "Received the best outgoing student award.", "spans": []}
+{"text": "Implemented caching with DBMS to cut latency by 40%.", "spans": [[25, 29]]}
+{"text": "Implemented caching with ONNX to cut latency by 40%.", "spans": [[25, 29]]}
+{"text": "Skills: django rest framework, bag-of-words, diffusion models, classifier", "spans": [[8, 29], [31, 43], [45, 61], [63, 73]]}
+{"text": "Created a chatbot powered by segmentation and convolutional neural networks.", "spans": [[29, 41], [46, 75]]}
+{"text": "Fine-tuned models using tf idf on a custom dataset.", "spans": [[24, 30]]}
+{"text": "Built a Java pipeline to process customer data.", "spans": [[8, 12]]}
+{"text": "Configured Fiber for secrets management.", "spans": [[11, 16]]}
+{"text": "Hands-on with Haystack and unittest.", "spans": [[14, 22], [27, 35]]}
+{"text": "Used SciPy, attention mechanism and llm for model development.", "spans": [[5, 10], [12, 31], [36, 39]]}
+{"text": "Configured vector db for secrets management.", "spans": [[11, 20]]}
+{"text": "Migrated the legacy system from large language models to Postman.", "spans": [[32, 53], [57, 64]]}
+{"text": "Monitored production systems with SwiftUI.", "spans": [[34, 41]]}
+{"text": "Used Symfony, statistical analysis and Embeddings for model development.", "spans": [[5, 12], [14, 34], [39, 49]]}
+{"text": "Organised a national level technical symposium.", "spans": []}
+{"text": "Familiar with c plus plus.", "spans": [[14, 25]]}
+{"text": "Configured Concurrency for secrets management.", "spans": [[11, 22]]}
+{"text": "Analysed logs stored in power-bi.", "spans": [[24, 32]]}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Proficient with classifiers.", "spans": [[16, 27]]}
+{"text": "Used advanced excel, Model Evaluation and Operating Systems for model development.", "spans": [[5, 19], [21, 37], [42, 59]]}
+{"text": "Fine-tuned models using Remix on a custom dataset.", "spans": [[24, 29]]}
+{"text": "Implemented caching with triton to cut latency by 40%.", "spans": [[25, 31]]}
+{"text": "Served models via mongo behind an API gateway.", "spans": [[18, 23]]}
+{"text": "Prototyped a recommendation engine in Fiber.", "spans": [[38, 43]]}
+{"text": "Analysed logs stored in spacy.", "spans": [[24, 29]]}
+{"text": "Express interest in mentoring juniors.", "spans": []}
+{"text": "Wrote data transformations in Hugging Face.", "spans": [[30, 42]]}
+{"text": "Led the adoption of vertex ai across three teams.", "spans": [[20, 29]]}
+{"text": "Skills: Question Answering, MinIO, lightgbm, embedding models", "spans": [[8, 26], [28, 33], [35, 43], [45, 61]]}
+{"text": "Delivered a dashboarding microservice handling 2k requests per second.", "spans": [[12, 24]]}
+{"text": "Visualised metrics using asynchronous programming.", "spans": [[25, 49]]}
+{"text": "Trained models with TorchServe and tracked experiments in C#.", "spans": [[20, 30], [58, 60]]}
+{"text": "Express interest in mentoring juniors.", "spans": []}
+{"text": "Delivered a Seaborn microservice handling 2k requests per second.", "spans": [[12, 19]]}
+{"text": "Analysed logs stored in sentence embeddings.", "spans": [[24, 43]]}
+{"text": "Analysed logs stored in Python.", "spans": [[24, 30]]}
+{"text": "Languages: vertex ai, torch", "spans": [[11, 20], [22, 27]]}
+{"text": "Monitored production systems with webpack.", "spans": [[34, 41]]}
+{"text": "Designed dashboards in document classification for the sales team.", "spans": [[23, 46]]}
+{"text": "Technologies used: vue and PyTorch.", "spans": [[19, 22], [27, 34]]}
+{"text": "Optimised queries on roberta for faster reporting.", "spans": [[21, 28]]}
+{"text": "Delivered a transformer microservice handling 2k requests per second.", "spans": [[12, 23]]}
+{"text": "Wrote data transformations in sass.", "spans": [[30, 34]]}
+{"text": "Created a chatbot powered by golang and time-series.", "spans": [[29, 35], [40, 51]]}
+{"text": "Indexed documents in docker for semantic search.", "spans": [[21, 27]]}
+{"text": "Contributed bug fixes to the gitlab ci open source project.", "spans": [[29, 38]]}
+{"text": "Trained models with godot and tracked experiments in bag of words.", "spans": [[20, 25], [53, 65]]}
+{"text": "Implemented caching with Scikit-learn to cut latency by 40%.", "spans": [[25, 37]]}
+{"text": "Migrated the legacy system from qlora to Dagster.", "spans": [[32, 37], [41, 48]]}
+{"text": "Implemented caching with multi-threading to cut latency by 40%.", "spans": [[25, 40]]}
+{"text": "Led the adoption of chroma across three teams.", "spans": [[20, 26]]}
+{"text": "Fine-tuned models using Kubeflow on a custom dataset.", "spans": [[24, 32]]}
+{"text": "Skills: GraphQL, Fiber, gan, TypeScript", "spans": [[8, 15], [17, 22], [24, 27], [29, 39]]}
+{"text": "Frameworks - node.js | Object Detection | Jetpack Compose", "spans": [[13, 20], [23, 39], [42, 57]]}
+{"text": "Hands-on with Actix and distributed systems.", "spans": [[14, 19], [24, 43]]}
+{"text": "Wrote data transformations in c sharp.", "spans": [[30, 37]]}
+{"text": "Built a transformer pipeline to process customer data.", "spans": [[8, 19]]}
+{"text": "Developed REST services using large language models and huggingface.", "spans": [[30, 51], [56, 67]]}
+{"text": "Skills: Time Series, Kafka, apache kafka, Tableau", "spans": [[8, 19], [21, 26], [28, 40], [42, 49]]}
+{"text": "Tools: MLflow, os concepts, React", "spans": [[7, 13], [15, 26], [28, 33]]}
+{"text": "Experienced in regression analysis, MinIO and llama.", "spans": [[15, 34], [36, 41], [46, 51]]}
+{"text": "Designed dashboards in Grafana for the sales team.", "spans": [[23, 30]]}
+{"text": "Wrote data transformations in Rust.", "spans": [[30, 34]]}
+{"text": "Hands-on with tailwind and Linux.", "spans": [[14, 22], [27, 32]]}
+{"text": "Benchmarked api development against Nginx for throughput.", "spans": [[12, 27], [36, 41]]}
+{"text": "Received the best outgoing student award.", "spans": []}
+{"text": "Experienced in competitive programming, catboost and low level design.", "spans": [[15, 38], [40, 48], [53, 69]]}
+{"text": "Configured Pandas for secrets management.", "spans": [[11, 17]]}
+{"text": "Used numpy, Grafana and precision and recall for model development.", "spans": [[5, 10], [12, 19], [24, 44]]}
+{"text": "Served models via Echo framework behind an API gateway.", "spans": [[18, 32]]}
+{"text": "Good communicator and a quick learner.", "spans": []}
+{"text": "Built the frontend in Hugging Face with lightgbm for state management.", "spans": [[22, 34], [40, 48]]}
+{"text": "Scaled the GCP cluster to handle peak traffic.", "spans": [[11, 14]]}
+{"text": "Built a whisper pipeline to process customer data.", "spans": [[8, 15]]}
+{"text": "Scored 98 percentile in the entrance examination.", "spans": []}
+{"text": "Organised a national level technical symposium.", "spans": []}
+{"text": "Refactored the Ray codebase to improve maintainability.", "spans": [[15, 18]]}
+{"text": "Contributed bug fixes to the Prometheus open source project.", "spans": [[29, 39]]}
+{"text": "Used networking, Playwright and shell script for model development.", "spans": [[5, 15], [17, 27], [32, 44]]}
+{"text": "Worked in the R&D department on reactive UI ideas.", "spans": []}
+{"text": "Technologies used: microsoft excel and test-driven development.", "spans": [[19, 34], [39, 62]]}
+{"text": "Fine-tuned models using prompt engineering on a custom dataset.", "spans": [[24, 42]]}
+{"text": "Containerised services with vue and orchestrated them with dbms.", "spans": [[28, 31], [59, 63]]}
+{"text": "Optimised queries on Prometheus for faster reporting.", "spans": [[21, 31]]}
+{"text": "Tech stack: PyTorch / Svelte / Cypress", "spans": [[12, 19], [22, 28], [31, 38]]}
+{"text": "Technologies used: Actix and infrastructure as code.", "spans": [[19, 24], [29, 51]]}
+{"text": "Fine-tuned models using tailwind on a custom dataset.", "spans": [[24, 32]]}
+{"text": "Integrated Echo framework into the existing Go backend.", "spans": [[11, 25], [44, 46]]}
+{"text": "Developed REST services using Unity and Neo4j.", "spans": [[30, 35], [40, 45]]}
+{"text": "Worked in the R&D department on reactive UI ideas.", "spans": []}
+{"text": "Hands-on with dockerized and Ruby on Rails.", "spans": [[14, 24], [29, 42]]}
+{"text": "Technologies used: Storybook and neural networks.", "spans": [[19, 28], [33, 48]]}
+{"text": "Monitored production systems with python.", "spans": [[34, 40]]}
+{"text": "Served models via fast api behind an API gateway.", "spans": [[18, 26]]}
+{"text": "Deployed the application with dsa on Jetpack Compose.", "spans": [[30, 33], [37, 52]]}
+{"text": "Scored 98 percentile in the entrance examination.", "spans": []}
+{"text": "Served models via faiss behind an API gateway.", "spans": [[18, 23]]}
+{"text": "Good communicator and a quick learner.", "spans": []}
+{"text": "Implemented caching with pinecone to cut latency by 40%.", "spans": [[25, 33]]}
+{"text": "Automated testing with spaCy and DuckDB.", "spans": [[23, 28], [33, 39]]}
+{"text": "Skills: data wrangling, Celery, test-driven development, Linkerd", "spans": [[8, 22], [24, 30], [32, 55], [57, 64]]}
+{"text": "Express interest in mentoring juniors.", "spans": []}
+{"text": "Seaborn developer with two internships.", "spans": [[0, 7]]}
+{"text": "Configured rnn for secrets management.", "spans": [[11, 14]]}
+{"text": "Tools: google cloud, document classifier, numpy", "spans": [[7, 19], [21, 40], [42, 47]]}
+{"text": "Frameworks - tdd | Bash | tensorflow2", "spans": [[13, 16], [19, 23], [26, 37]]}
+{"text": "Good communicator and a quick learner.", "spans": []}
+{"text": "Created a chatbot powered by REST APIs and Data Cleaning.", "spans": [[29, 38], [43, 56]]}
+{"text": "Wrote data transformations in TypeScript.", "spans": [[30, 40]]}
+{"text": "Tools: Tokio, Linux, JAX", "spans": [[7, 12], [14, 19], [21, 24]]}
+{"text": "Monitored production systems with Data Structures and Algorithms.", "spans": [[34, 64]]}
+{"text": "Wrote ETL jobs with Tokio feeding into distributed systems.", "spans": [[20, 25], [39, 58]]}
+{"text": "Refactored the convolutional neural networks codebase to improve maintainability.", "spans": [[15, 44]]}
+{"text": "Served models via Cypress behind an API gateway.", "spans": [[18, 25]]}
+{"text": "Experimented with Spring Boot for hyperparameter search.", "spans": [[18, 29]]}
+{"text": "Delivered a Symfony microservice handling 2k requests per second.", "spans": [[12, 19]]}
+{"text": "Visualised metrics using whisper.", "spans": [[25, 32]]}
+{"text": "Visualised metrics using dashboards.", "spans": [[25, 35]]}
+{"text": "Configured Ruby on Rails for secrets management.", "spans": [[11, 24]]}
+{"text": "Optimised queries on instruction tuning for faster reporting.", "spans": [[21, 39]]}
+{"text": "Benchmarked Supabase against llm agents for throughput.", "spans": [[12, 20], [29, 39]]}
+{"text": "Built the frontend in regression analysis with GraphQL for state management.", "spans": [[22, 41], [47, 54]]}
+{"text": "Proficient with c#.", "spans": [[16, 18]]}
+{"text": "Served models via leetcode behind an API gateway.", "spans": [[18, 26]]}
+{"text": "Hands-on with embedding and a/b testing.", "spans": [[14, 23], [28, 39]]}
+{"text": "Built mobile screens with restful api.", "spans": [[26, 37]]}
+{"text": "Tools: pinecone, eda, etcd", "spans": [[7, 15], [17, 20], [22, 26]]}
+{"text": "Received the best outgoing student award.", "spans": []}
+{"text": "Built mobile screens with Ceph.", "spans": [[26, 30]]}
+{"text": "Scaled the psql cluster to handle peak traffic.", "spans": [[11, 15]]}
+{"text": "Languages: high level design, cross-validation", "spans": [[11, 28], [30, 46]]}
+{"text": "Wrote data transformations in Scikit-learn.", "spans": [[30, 42]]}
+{"text": "Built mobile screens with spacy.", "spans": [[26, 31]]}
+{"text": "Scaled the a/b testing cluster to handle peak traffic.", "spans": [[11, 22]]}
+{"text": "Optimised queries on HTML for faster reporting.", "spans": [[21, 25]]}
+{"text": "Technologies used: sass and large language model.", "spans": [[19, 23], [28, 48]]}
+{"text": "Created a chatbot powered by Consul and tailwind css.", "spans": [[29, 35], [40, 52]]}
+{"text": "Benchmarked support vector machine against lstm for throughput.", "spans": [[12, 34], [43, 47]]}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Set up prompting for continuous deployment.", "spans": [[7, 16]]}
+{"text": "Languages: vector db, database design", "spans": [[11, 20], [22, 37]]}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Tech stack: Object-Oriented Programming / SwiftUI / Storybook", "spans": [[12, 39], [42, 49], [52, 61]]}
+{"text": "Volunteered at the local animal shelter on weekends.", "spans": []}
+{"text": "Visualised metrics using fine-tuned.", "spans": [[25, 35]]}
+{"text": "Replaced competitive programming with image processing, reducing costs by 25%.", "spans": [[9, 32], [38, 54]]}
+{"text": "Delivered a dbms microservice handling 2k requests per second.", "spans": [[12, 16]]}
+{"text": "Migrated the legacy system from Gin to expressjs.", "spans": [[32, 35], [39, 48]]}
+{"text": "Tools: reinforcement learning, tensorflow2, Actix", "spans": [[7, 29], [31, 42], [44, 49]]}
+{"text": "Scaled the BentoML cluster to handle peak traffic.", "spans": [[11, 18]]}
+{"text": "Fine-tuned models using Actix on a custom dataset.", "spans": [[24, 29]]}
+{"text": "Monitored production systems with Postman.", "spans": [[34, 41]]}
+{"text": "Containerised services with weights and biases and orchestrated them with DBMS.", "spans": [[28, 46], [74, 78]]}
+{"text": "Languages: prompt design, Phoenix", "spans": [[11, 24], [26, 33]]}
+{"text": "Contributed bug fixes to the eda open source project.", "spans": [[29, 32]]}
+{"text": "Languages: Named Entity Recognition, data preprocessing", "spans": [[11, 35], [37, 55]]}
+{"text": "Contributed bug fixes to the Elixir open source project.", "spans": [[29, 35]]}
+{"text": "Experimented with Spring Boot for hyperparameter search.", "spans": [[18, 29]]}
+{"text": "Contributed bug fixes to the Postman open source project.", "spans": [[29, 36]]}
+{"text": "Configured Swagger for secrets management.", "spans": [[11, 18]]}
+{"text": "Wrote ETL jobs with containerized feeding into document classification.", "spans": [[20, 33], [47, 70]]}
+{"text": "Indexed documents in LangChain for semantic search.", "spans": [[21, 30]]}
+{"text": "Wrote data transformations in qlora.", "spans": [[30, 35]]}
+{"text": "Received the best outgoing student award.", "spans": []}
+{"text": "Indexed documents in microsoft excel for semantic search.", "spans": [[21, 36]]}
+{"text": "Tech stack: GCP / Data Visualization / Laravel", "spans": [[12, 15], [18, 36], [39, 46]]}
+{"text": "Trained models with gpt and tracked experiments in data visualisation.", "spans": [[20, 23], [51, 69]]}
+{"text": "Replaced Ansible with data visualisation, reducing costs by 25%.", "spans": [[9, 16], [22, 40]]}
+{"text": "Graduated with distinction in 2024.", "spans": []}
+{"text": "Refactored the Webpack codebase to improve maintainability.", "spans": [[15, 22]]}
+{"text": "Indexed documents in Prisma for semantic search.", "spans": [[21, 27]]}
+{"text": "Hands-on with drf and cnns.", "spans": [[14, 17], [22, 26]]}
+{"text": "Proficient with summarization.", "spans": [[16, 29]]}
+{"text": "Contributed bug fixes to the Vault open source project.", "spans": [[29, 34]]}
+{"text": "Refactored the microsoft excel codebase to improve maintainability.", "spans": [[15, 30]]}
+{"text": "Migrated the legacy system from fine tuned to Linkerd.", "spans": [[32, 42], [46, 53]]}
+{"text": "Skills: structured query language, Embeddings, Deno, question-answering", "spans": [[8, 33], [35, 45], [47, 51], [53, 71]]}
+{"text": "Automated testing with Pandas and Seldon.", "spans": [[23, 29], [34, 40]]}
+{"text": "Fine-tuned models using RabbitMQ on a custom dataset.", "spans": [[24, 32]]}
+{"text": "vlookup developer with two internships.", "spans": [[0, 7]]}
+{"text": "Tools: C#, structured query language, helm", "spans": [[7, 9], [11, 36], [38, 42]]}
+{"text": "Delivered a openai api microservice handling 2k requests per second.", "spans": [[12, 22]]}
+{"text": "Containerised services with sagemaker and orchestrated them with Prisma.", "spans": [[28, 37], [65, 71]]}
+{"text": "Migrated the legacy system from storybook to Linux.", "spans": [[32, 41], [45, 50]]}
+{"text": "Optimised queries on pivot table for faster reporting.", "spans": [[21, 32]]}
+{"text": "Organised a national level technical symposium.", "spans": []}
+{"text": "Tech stack: ipython / Cypress / Rollup", "spans": [[12, 19], [22, 29], [32, 38]]}
+{"text": "Wrote ETL jobs with elasticsearch feeding into tableau.", "spans": [[20, 33], [47, 54]]}
+{"text": "Automated testing with Svelte and spacy.", "spans": [[23, 29], [34, 39]]}
+{"text": "Containerised services with Consul and orchestrated them with c plus plus.", "spans": [[28, 34], [62, 73]]}
+{"text": "Organised a national level technical symposium.", "spans": []}
+{"text": "Wrote data transformations in Tableau.", "spans": [[30, 37]]}
+{"text": "Scaled the transformer cluster to handle peak traffic.", "spans": [[11, 22]]}
+{"text": "Led the adoption of containerization across three teams.", "spans": [[20, 36]]}
+{"text": "Configured asynchronous programming for secrets management.", "spans": [[11, 35]]}
+{"text": "Experimented with multi-threading for hyperparameter search.", "spans": [[18, 33]]}
+{"text": "Trained models with ONNX and tracked experiments in Nginx.", "spans": [[20, 24], [52, 57]]}
+{"text": "Languages: containerized, DBMS", "spans": [[11, 24], [26, 30]]}
+{"text": "Skills: TorchServe, dax, power-bi, jupyter notebook", "spans": [[8, 18], [20, 23], [25, 33], [35, 51]]}
+{"text": "Scored 98 percentile in the entrance examination.", "spans": []}
+{"text": "Experienced in vector store, fine tuned and es6.", "spans": [[15, 27], [29, 39], [44, 47]]}
+{"text": "Prototyped a recommendation engine in REST APIs.", "spans": [[38, 47]]}
+{"text": "Hands-on with ansible and intent classification.", "spans": [[14, 21], [26, 47]]}
+{"text": "Hands-on with Hydra and Polars.", "spans": [[14, 19], [24, 30]]}
+{"text": "Served models via react.js behind an API gateway.", "spans": [[18, 26]]}
+{"text": "Replaced Phoenix with spark, reducing costs by 25%.", "spans": [[9, 16], [22, 27]]}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Automated testing with aws lambda and JavaScript.", "spans": [[23, 33], [38, 48]]}
+{"text": "Organised a national level technical symposium.", "spans": []}
+{"text": "Designed dashboards in large language models for the sales team.", "spans": [[23, 44]]}
+{"text": "Hands-on with WebSockets and Webpack.", "spans": [[14, 24], [29, 36]]}
+{"text": "Monitored production systems with collaborative filtering.", "spans": [[34, 57]]}
+{"text": "Replaced JAX with PostgreSQL, reducing costs by 25%.", "spans": [[9, 12], [18, 28]]}
+{"text": "Built a Node.js pipeline to process customer data.", "spans": [[8, 15]]}
+{"text": "Developed REST services using fast api and Apache Spark.", "spans": [[30, 38], [43, 55]]}
+{"text": "Languages: Django, BentoML", "spans": [[11, 17], [19, 26]]}
+{"text": "Proficient with cross-validation.", "spans": [[16, 32]]}
+{"text": "Tech stack: Authentication / Apache Spark / sklearn", "spans": [[12, 26], [29, 41], [44, 51]]}
+{"text": "Designed dashboards in PyTorch for the sales team.", "spans": [[23, 30]]}
+{"text": "Spring 2025 exchange student at a partner university.", "spans": []}
+{"text": "Scaled the Question Answering cluster to handle peak traffic.", "spans": [[11, 29]]}
+{"text": "Go-getter who thrives in fast-paced teams.", "spans": []}
+{"text": "Proficient with genai.", "spans": [[16, 21]]}
+{"text": "Experimented with ClickHouse for hyperparameter search.", "spans": [[18, 28]]}
+{"text": "Tech stack: Deep Learning / concurrency / drf", "spans": [[12, 25], [28, 39], [42, 45]]}
+{"text": "Migrated the legacy system from PostgreSQL to Deno.", "spans": [[32, 42], [46, 50]]}
+{"text": "Migrated the legacy system from Pulumi to PostgreSQL.", "spans": [[32, 38], [42, 52]]}
+{"text": "Used Supabase, kong and Generative AI for model development.", "spans": [[5, 13], [15, 19], [24, 37]]}
+{"text": "Go-getter who thrives in fast-paced teams.", "spans": []}
+{"text": "Built the frontend in k8s with openai api for state management.", "spans": [[22, 25], [31, 41]]}
+{"text": "Replaced Storybook with microsoft excel, reducing costs by 25%.", "spans": [[9, 18], [24, 39]]}
+{"text": "Prototyped a recommendation engine in yolov8.", "spans": [[38, 44]]}
+{"text": "Prototyped a recommendation engine in Text Summarization.", "spans": [[38, 56]]}
+{"text": "Contributed bug fixes to the version control open source project.", "spans": [[29, 44]]}
+{"text": "Good communicator and a quick learner.", "spans": []}
+{"text": "Integrated Consul into the existing HTML backend.", "spans": [[11, 17], [36, 40]]}
+{"text": "Technologies used: pgvector and clustering.", "spans": [[19, 27], [32, 42]]}
+{"text": "Trained models with collaborative filtering and tracked experiments in data preprocessing.", "spans": [[20, 43], [71, 89]]}
+{"text": "Skills: Exploratory Data Analysis, Unity, Grafana, Prefect", "spans": [[8, 33], [35, 40], [42, 49], [51, 58]]}
+{"text": "Integrated numpy into the existing bag of words backend.", "spans": [[11, 16], [35, 47]]}
+{"text": "Trained models with Text Summarization and tracked experiments in Laravel.", "spans": [[20, 38], [66, 73]]}
+{"text": "Served models via torch behind an API gateway.", "spans": [[18, 23]]}
+{"text": "Migrated the legacy system from pgvector to Ansible.", "spans": [[32, 40], [44, 51]]}
+{"text": "Analysed logs stored in vault.", "spans": [[24, 29]]}
+{"text": "Received the best outgoing student award.", "spans": []}
+{"text": "Developed REST services using Supervised Learning and Computer Networks.", "spans": [[30, 49], [54, 71]]}
+{"text": "Created a chatbot powered by dashboarding and opensearch.", "spans": [[29, 41], [46, 56]]}
+{"text": "Built mobile screens with Question Answering.", "spans": [[26, 44]]}
+{"text": "Built mobile screens with TorchServe.", "spans": [[26, 36]]}
+{"text": "Contributed bug fixes to the sentiment classification model open source project.", "spans": [[29, 59]]}
+{"text": "Monitored production systems with TensorFlow.", "spans": [[34, 44]]}
+{"text": "Tools: networking, object oriented programming, Gradient Boosting", "spans": [[7, 17], [19, 46], [48, 65]]}
+{"text": "Benchmarked Echo framework against Question Answering for throughput.", "spans": [[12, 26], [35, 53]]}
+{"text": "Built mobile screens with Go.", "spans": [[26, 28]]}
+{"text": "Fine-tuned models using SwiftUI on a custom dataset.", "spans": [[24, 31]]}
+{"text": "Served models via Triton behind an API gateway.", "spans": [[18, 24]]}
+{"text": "Replaced lightgbm with vuejs, reducing costs by 25%.", "spans": [[9, 17], [23, 28]]}
+{"text": "Led the adoption of ec2 across three teams.", "spans": [[20, 23]]}
+{"text": "Deployed the application with Bash on support vector machine.", "spans": [[30, 34], [38, 60]]}
+{"text": "Proficient with api development.", "spans": [[16, 31]]}
+{"text": "Migrated the legacy system from Next.js to time-series.", "spans": [[32, 39], [43, 54]]}
+{"text": "Delivered a Remix microservice handling 2k requests per second.", "spans": [[12, 17]]}
+{"text": "Built mobile screens with jupyter notebook.", "spans": [[26, 42]]}
+{"text": "Languages: ETL, vertex ai", "spans": [[11, 14], [16, 25]]}
+{"text": "Set up Optuna for continuous deployment.", "spans": [[7, 13]]}
+{"text": "Designed dashboards in genai for the sales team.", "spans": [[23, 28]]}
+{"text": "Led the adoption of Java across three teams.", "spans": [[20, 24]]}
+{"text": "Experimented with NLTK for hyperparameter search.", "spans": [[18, 22]]}
+{"text": "Proficient with bag of words.", "spans": [[16, 28]]}
+{"text": "Trained models with retrieval-augmented generation and tracked experiments in llm.", "spans": [[20, 50], [78, 81]]}
+{"text": "Skills: BentoML, natural language processing, Hydra, XGBoost4J", "spans": [[8, 15], [17, 44], [46, 51], [53, 62]]}
+{"text": "Contributed bug fixes to the convolutional neural networks open source project.", "spans": [[29, 58]]}
+{"text": "Deployed the application with database design on System Design.", "spans": [[30, 45], [49, 62]]}
+{"text": "Developed REST services using Recommender Systems and C#.", "spans": [[30, 49], [54, 56]]}
+{"text": "Migrated the legacy system from Seldon to Dagster.", "spans": [[32, 38], [42, 49]]}
+{"text": "Served models via eda behind an API gateway.", "spans": [[18, 21]]}
+{"text": "Integrated MySQL into the existing Ansible backend.", "spans": [[11, 16], [35, 42]]}
+{"text": "Skills: Time Series, apache airflow, genai, Computer Vision", "spans": [[8, 19], [21, 35], [37, 42], [44, 59]]}
+{"text": "Experimented with haystack for hyperparameter search.", "spans": [[18, 26]]}
+{"text": "Benchmarked object oriented programming against intent classification for throughput.", "spans": [[12, 39], [48, 69]]}
+{"text": "Visualised metrics using Gradient Boosting.", "spans": [[25, 42]]}
+{"text": "Delivered a ms excel microservice handling 2k requests per second.", "spans": [[12, 20]]}
+{"text": "Tools: deep-learning, image classification, vuejs", "spans": [[7, 20], [22, 42], [44, 49]]}
+{"text": "Frameworks - database management systems | Matplotlib | Vector Databases", "spans": [[13, 40], [43, 53], [56, 72]]}
+{"text": "Experienced in es6, diffusion models and Unity.", "spans": [[15, 18], [20, 36], [41, 46]]}
+{"text": "Proficient with tool calling.", "spans": [[16, 28]]}
+{"text": "Migrated the legacy system from react.js to peft.", "spans": [[32, 40], [44, 48]]}
+{"text": "Visualised metrics using phoenix.", "spans": [[25, 32]]}
+{"text": "Good communicator and a quick learner.", "spans": []}
+{"text": "Worked in the R&D department on reactive UI ideas.", "spans": []}
+{"text": "Configured time-series for secrets management.", "spans": [[11, 22]]}
+{"text": "Frameworks - Echo framework | apache kafka | hugging face transformers", "spans": [[13, 27], [30, 42], [45, 70]]}
+{"text": "Delivered a data wrangling microservice handling 2k requests per second.", "spans": [[12, 26]]}
+{"text": "Analysed logs stored in distributed systems.", "spans": [[24, 43]]}
+{"text": "Tools: prompting, message queues, clustering", "spans": [[7, 16], [18, 32], [34, 44]]}
+{"text": "Automated testing with csharp and fine-tuned.", "spans": [[23, 29], [34, 44]]}
+{"text": "Express interest in mentoring juniors.", "spans": []}
+{"text": "Used gpt, yolov5 and vector store for model development.", "spans": [[5, 8], [10, 16], [21, 33]]}
+{"text": "Proficient with Pulumi.", "spans": [[16, 22]]}
+{"text": "Benchmarked vector db against instruction tuning for throughput.", "spans": [[12, 21], [30, 48]]}
+{"text": "Prototyped a recommendation engine in summarization.", "spans": [[38, 51]]}
+{"text": "Delivered a model deployment microservice handling 2k requests per second.", "spans": [[12, 28]]}
+{"text": "Built the frontend in Angular with object oriented programming for state management.", "spans": [[22, 29], [35, 62]]}
+{"text": "Developed REST services using restful api and Ruby on Rails.", "spans": [[30, 41], [46, 59]]}
+{"text": "Delivered a distributed systems microservice handling 2k requests per second.", "spans": [[12, 31]]}
+{"text": "Delivered a Prisma microservice handling 2k requests per second.", "spans": [[12, 18]]}
+{"text": "Go-getter who thrives in fast-paced teams.", "spans": []}
+{"text": "Visualised metrics using elt.", "spans": [[25, 28]]}
+{"text": "Tech stack: Java / big query / docker-compose", "spans": [[12, 16], [19, 28], [31, 45]]}

@@ -1,0 +1,40 @@
+{"section": "projects", "text": "Built a REST API in Go with PostgreSQL and Redis caching.", "gold": ["REST APIs", "Go", "PostgreSQL", "Redis", "Caching"]}
+{"section": "summary", "text": "Good communicator with strong GitHub contributions to open source.", "gold": []}
+{"section": "skills", "text": "Languages: Python, Java, JavaScript, C++, C#", "gold": ["Python", "Java", "JavaScript", "C++", "C#"]}
+{"section": "projects", "text": "Fine-tuned BERT using Hugging Face Transformers and PyTorch for intent classification.", "gold": ["Fine-tuning", "BERT", "Hugging Face", "PyTorch", "Text Classification"]}
+{"section": "experience", "text": "No experience with Kubernetes yet, but deployed services with Docker Compose.", "gold": ["Docker"]}
+{"section": "summary", "text": "Currently learning Rust and exploring systems programming.", "gold": []}
+{"section": "experience", "text": "Worked in the R&D team on reactive UI components.", "gold": []}
+{"section": "skills", "text": "Tools: sklearn, k8s, Postgres, ReactJS, NodeJS", "gold": ["Scikit-learn", "Kubernetes", "PostgreSQL", "React", "Node.js"]}
+{"section": "projects", "text": "Implemented a retrieval-augmented generation chatbot with LangChain and a FAISS vector store.", "gold": ["RAG", "LangChain", "Vector Databases"]}
+{"section": "experience", "text": "Analysed sales data in Excel with pivot tables and built a Power BI dashboard.", "gold": ["Excel", "Power BI", "Data Visualization"]}
+{"section": "projects", "text": "Trained a YOLOv8 object detector with OpenCV preprocessing for traffic monitoring.", "gold": ["Object Detection", "OpenCV"]}
+{"section": "skills", "text": "Machine Learning, Deep Learning, NLP, Computer Vision", "gold": ["Machine Learning", "Deep Learning", "NLP", "Computer Vision"]}
+{"section": "experience", "text": "Responsible for writing unit tests with pytest and setting up GitHub Actions CI.", "gold": ["Unit Testing", "CI/CD"]}
+{"section": "summary", "text": "Spring 2025 exchange student who likes to express ideas through writing.", "gold": []}
+{"section": "projects", "text": "Built a Spring Boot microservice with JWT authentication and MySQL.", "gold": ["Spring Boot", "Microservices", "Authentication", "MySQL"]}
+{"section": "projects", "text": "Developed a Next.js frontend styled with Tailwind CSS and deployed it on Vercel.", "gold": ["Next.js", "CSS"]}
+{"section": "experience", "text": "Ran A/B tests and hypothesis testing to evaluate pricing experiments.", "gold": ["Statistics"]}
+{"section": "projects", "text": "Forecasted demand with ARIMA and XGBoost on two years of sales data.", "gold": ["Time Series", "Gradient Boosting"]}
+{"section": "skills", "text": "R, SQL, Tableau, Jupyter", "gold": ["R", "SQL", "Tableau", "Jupyter"]}
+{"section": "experience", "text": "Scored an A in the course and wrote a report on R&D spending.", "gold": []}
+{"section": "projects", "text": "Implemented an LSTM for sentiment analysis and compared it with TF-IDF features.", "gold": ["RNN", "Sentiment Analysis", "TF-IDF"]}
+{"section": "projects", "text": "Built ETL pipelines with Apache Airflow and PySpark on AWS EMR.", "gold": ["ETL", "Airflow", "Apache Spark", "AWS"]}
+{"section": "summary", "text": "I have never used TensorFlow, though I know PyTorch well.", "gold": ["PyTorch"]}
+{"section": "projects", "text": "Created a Streamlit demo for a text summarization model served with FastAPI.", "gold": ["Streamlit", "Text Summarization", "FastAPI"]}
+{"section": "experience", "text": "Migrated MongoDB collections to DynamoDB and wrote Terraform for infrastructure.", "gold": ["MongoDB", "DynamoDB", "Terraform"]}
+{"section": "projects", "text": "Wrote a multithreaded web crawler in Java using object-oriented design.", "gold": ["Concurrency", "Java", "Object-Oriented Programming"]}
+{"section": "experience", "text": "Tracked experiments with MLflow and Weights & Biases during model training.", "gold": ["MLflow", "Weights & Biases"]}
+{"section": "projects", "text": "Built a JavaScript game; no Java involved.", "gold": ["JavaScript"]}
+{"section": "projects", "text": "Implemented named entity recognition with spaCy for medical notes.", "gold": ["Named Entity Recognition", "spaCy"]}
+{"section": "projects", "text": "Designed a GraphQL API gateway and a gRPC service in Go.", "gold": ["GraphQL", "gRPC", "Go"]}
+{"section": "summary", "text": "Go-getter who thrives in fast-paced teams.", "gold": []}
+{"section": "experience", "text": "Built a recommendation system using collaborative filtering on 1M ratings.", "gold": ["Recommender Systems"]}
+{"section": "skills", "text": "Cloud: AWS (EC2, S3, Lambda), GCP, Azure", "gold": ["AWS", "GCP", "Azure"]}
+{"section": "projects", "text": "Quantized a transformer to ONNX and ran inference with CUDA.", "gold": ["Transformers", "ONNX", "CUDA"]}
+{"section": "experience", "text": "Cleaned and preprocessed survey data with pandas and NumPy before EDA.", "gold": ["Data Cleaning", "Pandas", "NumPy", "Exploratory Data Analysis"]}
+{"section": "projects", "text": "Trained a U-Net for semantic segmentation of satellite images in PyTorch.", "gold": ["Image Segmentation", "PyTorch"]}
+{"section": "experience", "text": "Set up Kafka consumers and RabbitMQ queues for asynchronous processing.", "gold": ["Kafka", "RabbitMQ", "Concurrency"]}
+{"section": "projects", "text": "Prompt engineering and function calling with the Gemini API for an AI agent.", "gold": ["Prompt Engineering", "AI Agents", "LLMs"]}
+{"section": "summary", "text": "Familiar with cloud platforms but lacking hands-on experience with Azure.", "gold": []}
+{"section": "skills", "text": "Frameworks: Django, Flask, Express.js, Angular, Vue", "gold": ["Django", "Flask", "Express.js", "Angular", "Vue.js"]}

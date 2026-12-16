@@ -1,0 +1,205 @@
+{
+  "dataset": {
+    "resumes": 14,
+    "job_descriptions": 7,
+    "pairs": 98
+  },
+  "metrics": {
+    "mrr": "reciprocal rank of the first same-role resume",
+    "ndcg@5": "graded nDCG (same role = 2, adjacent = 1)",
+    "p@2": "fraction of the top 2 that are same-role (each JD has exactly 2)",
+    "auc": "ROC-AUC separating same-role resumes from all others, per JD"
+  },
+  "method_descriptions": {
+    "keyword_jaccard": "Jaccard overlap of extracted taxonomy skills",
+    "tfidf_cosine": "Cosine of TF-IDF vectors fitted on the 21 documents",
+    "embedding_document": "Cosine of whole-document embeddings (truncated at the model's max sequence length; original approach)",
+    "embedding_chunked": "Requirement-level coverage: mean calibrated best-match cosine between JD requirements and resume evidence sentences",
+    "hybrid_compatibility": "Full job compatibility score (skill evidence + requirement coverage)"
+  },
+  "models": [
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "dimension": 384,
+      "max_seq_length": 256,
+      "parameters_millions": 22.7,
+      "load_seconds": 0.16,
+      "encode_sentences_per_second_cpu": 300.3,
+      "full_pipeline_seconds_98_pairs": 55.81,
+      "methods": {
+        "keyword_jaccard": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9475,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "tfidf_cosine": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9696,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "embedding_document": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9314,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "embedding_chunked": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9506,
+          "p@2": 0.9286,
+          "auc": 0.9821
+        },
+        "hybrid_compatibility": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9662,
+          "p@2": 0.9286,
+          "auc": 0.994
+        }
+      },
+      "requirement_best_match_cosine": {
+        "relevant": {
+          "n": 86,
+          "mean": 0.3946,
+          "p25": 0.3308,
+          "p75": 0.4789
+        },
+        "adjacent": {
+          "n": 172,
+          "mean": 0.2536,
+          "p25": 0.2016,
+          "p75": 0.3029
+        },
+        "unrelated": {
+          "n": 344,
+          "mean": 0.1959,
+          "p25": 0.1384,
+          "p75": 0.2434
+        }
+      }
+    },
+    {
+      "model": "BAAI/bge-small-en-v1.5",
+      "dimension": 384,
+      "max_seq_length": 512,
+      "parameters_millions": 33.4,
+      "load_seconds": 0.57,
+      "encode_sentences_per_second_cpu": 135.2,
+      "full_pipeline_seconds_98_pairs": 134.56,
+      "methods": {
+        "keyword_jaccard": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9475,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "tfidf_cosine": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9696,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "embedding_document": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9723,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "embedding_chunked": {
+          "mrr": 0.6238,
+          "ndcg@5": 0.7259,
+          "p@2": 0.3571,
+          "auc": 0.8036
+        },
+        "hybrid_compatibility": {
+          "mrr": 1.0,
+          "ndcg@5": 0.949,
+          "p@2": 1.0,
+          "auc": 1.0
+        }
+      },
+      "requirement_best_match_cosine": {
+        "relevant": {
+          "n": 86,
+          "mean": 0.7089,
+          "p25": 0.6774,
+          "p75": 0.7558
+        },
+        "adjacent": {
+          "n": 172,
+          "mean": 0.6536,
+          "p25": 0.62,
+          "p75": 0.6915
+        },
+        "unrelated": {
+          "n": 344,
+          "mean": 0.605,
+          "p25": 0.5702,
+          "p75": 0.6422
+        }
+      }
+    },
+    {
+      "model": "sentence-transformers/all-mpnet-base-v2",
+      "dimension": 768,
+      "max_seq_length": 384,
+      "parameters_millions": 109.5,
+      "load_seconds": 1.73,
+      "encode_sentences_per_second_cpu": 65.3,
+      "full_pipeline_seconds_98_pairs": 213.59,
+      "methods": {
+        "keyword_jaccard": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9475,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "tfidf_cosine": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9696,
+          "p@2": 1.0,
+          "auc": 1.0
+        },
+        "embedding_document": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9449,
+          "p@2": 0.9286,
+          "auc": 0.994
+        },
+        "embedding_chunked": {
+          "mrr": 1.0,
+          "ndcg@5": 0.951,
+          "p@2": 0.9286,
+          "auc": 0.994
+        },
+        "hybrid_compatibility": {
+          "mrr": 1.0,
+          "ndcg@5": 0.9333,
+          "p@2": 1.0,
+          "auc": 1.0
+        }
+      },
+      "requirement_best_match_cosine": {
+        "relevant": {
+          "n": 86,
+          "mean": 0.4197,
+          "p25": 0.3279,
+          "p75": 0.4985
+        },
+        "adjacent": {
+          "n": 172,
+          "mean": 0.2607,
+          "p25": 0.1779,
+          "p75": 0.329
+        },
+        "unrelated": {
+          "n": 344,
+          "mean": 0.2078,
+          "p25": 0.1451,
+          "p75": 0.2612
+        }
+      }
+    }
+  ]
+}
