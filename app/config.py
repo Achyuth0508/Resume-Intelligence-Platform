@@ -1,234 +1,85 @@
-SECTION_WEIGHTS = {
-    "skills":      0.35,
-    "projects":    0.35,
-    "experience":  0.20,
-    "education":   0.10,
-}
+import os
+from dataclasses import dataclass, field
+from pathlib import Path
 
-AIML_SKILLS = {
-    "Python": 10,
-    "PyTorch": 15,
-    "TensorFlow": 15,
-    "Machine Learning": 12,
-    "Deep Learning": 15,
-    "NLP": 18,
-    "Transformers": 20,
-    "LangChain": 15,
-    "RAG": 18,
-    "Docker": 10,
-    "FastAPI": 10,
-    "Computer Vision": 12,
-    "Pandas": 8,
-    "NumPy": 8,
-    "Scikit-learn": 10,
-    "HuggingFace": 15,
-    "ONNX": 8,
-    "CUDA": 10,
-    "Keras": 10,
-    "OpenCV": 10,
-    "Matplotlib": 6,
-    "Seaborn": 6,
-    "SQL": 8,
-    "Git": 6,
-    "Linux": 6,
-    "AWS": 10,
-    "GCP": 10,
-    "MLflow": 12,
-    "Weights & Biases": 10,
-    "FAISS": 14,
-    "ChromaDB": 12,
-    "Pinecone": 12,
-    "Streamlit": 8,
-    "Gradio": 8,
-    "Stable Diffusion": 14,
-    "Prompt Engineering": 12,
-    "fine-tuning": 18,
-    "LoRA": 16,
-    "PEFT": 14,
-}
+from dotenv import load_dotenv
 
-AIML_PROJECT_KEYWORDS = {
-    "RAG": 20,
-    "Transformers": 20,
-    "LLM": 20,
-    "LangChain": 15,
-    "FastAPI": 10,
-    "PyTorch": 15,
-    "Docker": 10,
-    "Computer Vision": 15,
-    "NLP": 15,
-    "fine-tuning": 20,
-    "embedding": 15,
-    "vector database": 18,
-    "retrieval": 16,
-    "chatbot": 12,
-    "classification": 12,
-    "detection": 12,
-    "segmentation": 14,
-    "summarization": 14,
-    "question answering": 16,
-    "sentiment": 12,
-    "recommendation": 14,
-    "deployed": 16,
-    "API": 10,
-    "dataset": 10,
-    "accuracy": 10,
-    "F1": 10,
-    "benchmark": 14,
-    "real-time": 14,
-    "scalable": 14,
-    "pipeline": 12,
-}
+load_dotenv()
 
-AIML_EXPERIENCE_KEYWORDS = {
-    "Intern": 10,
-    "Machine Learning": 20,
-    "Deep Learning": 20,
-    "NLP": 20,
-    "Transformers": 25,
-    "PyTorch": 15,
-    "TensorFlow": 15,
-    "Research": 15,
-    "model deployment": 20,
-    "data scientist": 20,
-    "AI engineer": 20,
-    "MLOps": 18,
-    "model training": 16,
-}
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+APP_DIR = Path(__file__).resolve().parent
+TAXONOMY_PATH = APP_DIR / "data" / "skills_taxonomy.json"
+DATASETS_DIR = PROJECT_ROOT / "datasets"
+MODELS_DIR = PROJECT_ROOT / "models"
 
-SDE_SKILLS = {
-    "C++": 15,
-    "Java": 15,
-    "DBMS": 12,
-    "Operating Systems": 12,
-    "Computer Networks": 10,
-    "DSA": 20,
-    "REST API": 10,
-    "Node.js": 10,
-    "Express.js": 10,
-    "SQL": 10,
-    "MongoDB": 8,
-    "Docker": 10,
-    "Git": 6,
-    "React": 8,
-    "System Design": 15,
-    "Kubernetes": 12,
-    "Redis": 10,
-    "GraphQL": 8,
-    "PostgreSQL": 10,
-    "TypeScript": 10,
-    "Go": 12,
-    "Rust": 12,
-    "Spring Boot": 10,
-    "Django": 10,
-    "Flask": 8,
-    "AWS": 12,
-    "CI/CD": 10,
-    "Linux": 8,
-    "Kafka": 12,
-    "gRPC": 12,
-}
 
-SDE_PROJECT_KEYWORDS = {
-    "REST API": 15,
-    "Microservices": 20,
-    "Docker": 10,
-    "React": 10,
-    "Node.js": 15,
-    "Database": 10,
-    "Authentication": 10,
-    "Scalable": 20,
-    "CI/CD": 15,
-    "Load balancing": 18,
-    "deployed": 16,
-    "real-time": 14,
-    "WebSocket": 14,
-    "OAuth": 12,
-    "caching": 12,
-    "queue": 12,
-    "distributed": 18,
-    "high availability": 18,
-    "API gateway": 14,
-    "testing": 10,
-}
+def _env_list(name: str, default: str) -> list[str]:
+    return [item.strip() for item in os.getenv(name, default).split(",") if item.strip()]
 
-SDE_EXPERIENCE_KEYWORDS = {
-    "Intern": 10,
-    "Backend": 20,
-    "API": 15,
-    "Database": 15,
-    "System Design": 20,
-    "Microservices": 20,
-    "React": 10,
-    "Frontend": 12,
-    "Full Stack": 15,
-    "DevOps": 15,
-    "SRE": 15,
-    "software engineer": 20,
-}
 
-CGPA_SCORE_MAP = {
-    (9.0, 10.1): 100,
-    (8.5, 9.0):  90,
-    (8.0, 8.5):  80,
-    (7.5, 8.0):  70,
-    (7.0, 7.5):  60,
-    (0.0, 7.0):  40,
-}
+def _env_bool(name: str, default: bool) -> bool:
+    value = os.getenv(name)
+    if value is None:
+        return default
+    return value.strip().lower() in {"1", "true", "yes", "on"}
 
-TIER1_INSTITUTES = [
-    "iit", "nit", "bits", "iisc", "iiit", "iitdh", "iitb", "iitd",
-    "iitm", "iitk", "iith", "iitg", "iitr", "iitbhu", "iitj", "iiti",
-]
 
-WEAK_BULLET_PATTERNS = [
-    r"\bworked on\b",
-    r"\bhelped (with|in)\b",
-    r"\bresponsible for\b",
-    r"\bwas involved\b",
-    r"\bassisted\b",
-    r"\bcontributed to\b",
-    r"\bdid\b",
-    r"\bhandled\b",
-]
+@dataclass(frozen=True)
+class QualityWeights:
+    structure: float = 0.15
+    bullet_impact: float = 0.30
+    skill_evidence: float = 0.25
+    project_depth: float = 0.30
 
-STRONG_BULLET_PATTERNS = [
-    r"\b\d+\s*%\b",
-    r"\breduced\b",
-    r"\bimproved\b",
-    r"\bincreased\b",
-    r"\bachieved\b",
-    r"\bbuilt\b",
-    r"\bdeployed\b",
-    r"\bdesigned\b",
-    r"\boptimized\b",
-    r"\bautomated\b",
-    r"\bscaled\b",
-    r"\barchitected\b",
-]
 
-PROJECT_COMPLEXITY_SIGNALS = {
-    "deployed": 15,
-    "production": 15,
-    "real-time": 12,
-    "scalable": 12,
-    "distributed": 15,
-    "API": 8,
-    "docker": 10,
-    "kubernetes": 15,
-    "database": 8,
-    "authentication": 8,
-    "pipeline": 10,
-    "automated": 10,
-    "tested": 8,
-    "CI/CD": 12,
-    "users": 10,
-    "requests": 10,
-    "latency": 12,
-    "accuracy": 10,
-    "benchmark": 12,
-    "open source": 15,
-    "github": 8,
-    "million": 15,
-    "thousand": 10,
-}
+@dataclass(frozen=True)
+class CompatibilityWeights:
+    required_skills: float = 0.45
+    preferred_skills: float = 0.15
+    requirement_coverage: float = 0.40
+
+
+@dataclass(frozen=True)
+class EvidenceCredit:
+    demonstrated: float = 1.0
+    listed: float = 0.6
+    related: float = 0.35
+    missing: float = 0.0
+
+
+@dataclass(frozen=True)
+class SimilarityCalibration:
+    floor: float = 0.20
+    ceiling: float = 0.60
+    match_threshold: float = 0.45
+
+
+@dataclass(frozen=True)
+class Settings:
+    embedding_model: str = field(default_factory=lambda: os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2"))
+    role_classifier: str = field(default_factory=lambda: os.getenv("ROLE_CLASSIFIER", "tfidf_logreg"))
+    gemini_api_key: str | None = field(default_factory=lambda: os.getenv("GEMINI_API_KEY") or None)
+    gemini_model: str = field(default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-2.5-flash"))
+    llm_timeout_seconds: float = field(default_factory=lambda: float(os.getenv("LLM_TIMEOUT_SECONDS", "45")))
+    max_upload_mb: float = field(default_factory=lambda: float(os.getenv("MAX_UPLOAD_MB", "5")))
+    max_pdf_pages: int = field(default_factory=lambda: int(os.getenv("MAX_PDF_PAGES", "6")))
+    max_jd_chars: int = field(default_factory=lambda: int(os.getenv("MAX_JD_CHARS", "15000")))
+    cors_origins: list[str] = field(default_factory=lambda: _env_list("CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000"))
+    preload_models: bool = field(default_factory=lambda: _env_bool("PRELOAD_MODELS", True))
+    use_skill_ner: bool = field(default_factory=lambda: _env_bool("USE_SKILL_NER", True))
+    skill_ner_min_confidence: float = field(default_factory=lambda: float(os.getenv("SKILL_NER_MIN_CONFIDENCE", "0.8")))
+    quality_weights: QualityWeights = field(default_factory=QualityWeights)
+    compatibility_weights: CompatibilityWeights = field(default_factory=CompatibilityWeights)
+    evidence_credit: EvidenceCredit = field(default_factory=EvidenceCredit)
+    calibration: SimilarityCalibration = field(default_factory=SimilarityCalibration)
+
+    @property
+    def max_upload_bytes(self) -> int:
+        return int(self.max_upload_mb * 1024 * 1024)
+
+    @property
+    def llm_enabled(self) -> bool:
+        return bool(self.gemini_api_key)
+
+
+settings = Settings()
