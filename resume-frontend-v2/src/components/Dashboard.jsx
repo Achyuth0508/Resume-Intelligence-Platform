@@ -1,61 +1,50 @@
-import ScoreCard          from "./ScoreCard";
-import SkillsSection       from "./SkillsSection";
-import WeaknessSection     from "./WeaknessSection";
-import RecommendationSection from "./RecommendationSection";
+import { useState } from "react";
+import { InsightsPanel, InterviewPanel } from "./AiPanels";
+import JobMatchPanel from "./JobMatchPanel";
+import Overview from "./Overview";
+import QualityPanel from "./QualityPanel";
+import SkillsPanel from "./SkillsPanel";
 
 export default function Dashboard({ result, onReset }) {
-  const { role, scores, missing_skills, jd_match, jd_ranked_missing,
-          weaknesses, ai_project_result, ai_feedback,
-          ai_skill_recommendations, sections_found } = result;
+  const tabs = [
+    { id: "overview", label: "Overview" },
+    { id: "skills", label: "Skills", count: result.skills.items.length },
+    { id: "match", label: "Job match", count: result.job_match ? `${Math.round(result.job_match.score)}` : null },
+    { id: "quality", label: "Resume quality", count: result.quality.weak_bullets.length || null },
+    { id: "interview", label: "Interview prep", count: result.interview_questions.length + result.llm.interview_questions.length },
+    { id: "insights", label: "AI insights" },
+  ];
+  const [active, setActive] = useState("overview");
 
   return (
-    <div style={{ maxWidth: 860, margin: "0 auto" }}>
-
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 28, flexWrap: "wrap", gap: 12 }}>
+    <div>
+      <div className="row" style={{ justifyContent: "space-between", marginBottom: 18 }}>
         <div>
-          <p className="mono" style={{ fontSize: 11, color: "var(--txt-3)", marginBottom: 4 }}>Analysis complete</p>
-          <p style={{ fontSize: 13, color: "var(--txt-2)" }}>
-            Sections: <span style={{ color: "var(--txt)" }}>{sections_found?.join(", ")}</span>
+          <h2 style={{ fontSize: 22 }}>Analysis report</h2>
+          <p className="small faint">
+            {result.resume.word_count} words · sections: {result.resume.sections_found.join(", ") || "none detected"} · {result.meta.processing_ms} ms
           </p>
         </div>
-        <button
-          onClick={onReset}
-          style={{
-            padding: "8px 16px", borderRadius: 8, fontSize: 13, fontWeight: 600,
-            background: "var(--card)", border: "1px solid var(--border-hi)",
-            color: "var(--txt-2)", cursor: "pointer", fontFamily: "'Syne', sans-serif",
-          }}
-        >
-          ← Analyze another
-        </button>
+        <button className="btn" onClick={onReset}>← Analyze another</button>
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginBottom: 16 }}>
-        <div style={{ gridColumn: "1 / -1" }}>
-          <ScoreCard scores={scores} roleInfo={role} />
-        </div>
-      </div>
+      <nav className="tabs" role="tablist">
+        {tabs.map((tab) => (
+          <button key={tab.id} role="tab" aria-selected={active === tab.id} className={`tab ${active === tab.id ? "active" : ""}`} onClick={() => setActive(tab.id)}>
+            {tab.label}
+            {tab.count ? <span className="count">{tab.count}</span> : null}
+          </button>
+        ))}
+      </nav>
 
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 16 }}>
-        <SkillsSection
-          scores={scores}
-          missingSkills={missing_skills}
-          jdMatch={jd_match}
-          jdRankedMissing={jd_ranked_missing}
-        />
+      {active === "overview" && <Overview result={result} goTo={setActive} />}
+      {active === "skills" && <SkillsPanel skills={result.skills} />}
+      {active === "match" && <JobMatchPanel match={result.job_match} />}
+      {active === "quality" && <QualityPanel quality={result.quality} />}
+      {active === "interview" && <InterviewPanel templates={result.interview_questions} llm={result.llm} />}
+      {active === "insights" && <InsightsPanel llm={result.llm} />}
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-          <WeaknessSection
-            weaknesses={weaknesses}
-            bulletQuality={scores?.bullet_quality}
-          />
-          <RecommendationSection
-            aiFeedback={ai_feedback}
-            aiSkillRecs={ai_skill_recommendations}
-            aiProjectResult={ai_project_result}
-          />
-        </div>
-      </div>
+      <p className="small faint" style={{ marginTop: 28 }}>{result.meta.disclaimer}</p>
     </div>
   );
 }
