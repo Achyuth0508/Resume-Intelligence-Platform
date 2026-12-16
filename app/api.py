@@ -1,10 +1,12 @@
 import logging
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.config import settings
 from app.nlp.pdf_extraction import DocumentError, extract_text_from_pdf_bytes, validate_pdf_bytes
@@ -71,6 +73,9 @@ def create_app(service: AnalysisService | None = None) -> FastAPI:
             raise HTTPException(status_code=500, detail="Analysis failed due to an internal error.")
         logger.info("Analysed resume (%d chars, jd=%s) in %d ms", len(text), bool(jd_text), result.meta.processing_ms)
         return result
+
+    if settings.frontend_dist and Path(settings.frontend_dist, "index.html").is_file():
+        app.mount("/", StaticFiles(directory=settings.frontend_dist, html=True), name="frontend")
 
     return app
 

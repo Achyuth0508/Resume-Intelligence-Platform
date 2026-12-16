@@ -1,0 +1,13 @@
+venv
+.venv
+**/__pycache__
+**/node_modules
+**/dist
+models
+.git
+.env
+.env.*
+.pytest_cache
+evaluation
+tests
+*.pdf

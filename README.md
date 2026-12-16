@@ -262,6 +262,10 @@ Nothing here depends on a particular host. The backend is a single stateless Fas
 - Environment variables are listed in `.env.example`. In production set `CORS_ORIGINS` to the frontend's URL and set `GEMINI_API_KEY` as a host secret, never in the repository.
 - Health check: `GET /api/health`.
 
+**Docker**
+- The root `Dockerfile` builds the dashboard and serves it from FastAPI, so one container hosts the whole app on one URL. At build time it installs CPU-only PyTorch, downloads MiniLM, trains the role classifier and fetches the skill NER from [bunny2705/resume-skill-ner](https://huggingface.co/bunny2705/resume-skill-ner).
+- `render.yaml` deploys it to Render's free plan with the skill NER switched off and single-threaded inference to keep memory down.
+
 **Frontend**
 - `npm run build` produces `resume-frontend-v2/dist/`, which any static host can serve.
 - Set `VITE_API_BASE` at build time to the backend URL (for example `https://api.example.com`). If you leave it empty, requests go to the same origin under `/api`.

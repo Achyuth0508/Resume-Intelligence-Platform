@@ -65,3 +65,15 @@ def test_rejects_oversized_jd(client, sample_pdf):
 
 def test_missing_file_is_validation_error(client):
     assert client.post("/api/analyze", data={"jd_text": "hello"}).status_code == 422
+
+
+def test_serves_built_frontend_without_shadowing_api(service, tmp_path, monkeypatch):
+    import dataclasses
+
+    import app.api as api_module
+
+    (tmp_path / "index.html").write_text("<!DOCTYPE html><title>dashboard</title>", encoding="utf-8")
+    monkeypatch.setattr(api_module, "settings", dataclasses.replace(api_module.settings, frontend_dist=str(tmp_path)))
+    with TestClient(create_app(service)) as test_client:
+        assert "dashboard" in test_client.get("/").text
+        assert test_client.get("/api/health").json()["status"] == "ok"

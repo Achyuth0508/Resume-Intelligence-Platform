@@ -65,6 +65,7 @@ class Settings:
     max_pdf_pages: int = field(default_factory=lambda: int(os.getenv("MAX_PDF_PAGES", "6")))
     max_jd_chars: int = field(default_factory=lambda: int(os.getenv("MAX_JD_CHARS", "15000")))
     cors_origins: list[str] = field(default_factory=lambda: _env_list("CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000"))
+    frontend_dist: str | None = field(default_factory=lambda: os.getenv("FRONTEND_DIST") or None)
     preload_models: bool = field(default_factory=lambda: _env_bool("PRELOAD_MODELS", True))
     use_skill_ner: bool = field(default_factory=lambda: _env_bool("USE_SKILL_NER", True))
     skill_ner_min_confidence: float = field(default_factory=lambda: float(os.getenv("SKILL_NER_MIN_CONFIDENCE", "0.8")))

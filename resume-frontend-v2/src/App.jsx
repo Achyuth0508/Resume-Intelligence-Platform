@@ -59,6 +59,10 @@ export default function App() {
         {!loading && !result && <UploadForm onAnalyze={handleAnalyze} llmConfigured={health?.llm_configured} />}
         {!loading && result && <Dashboard result={result} onReset={() => { setResult(null); setError(null); }} />}
       </main>
+
+      <footer className="small faint" style={{ textAlign: "center", padding: "24px 16px" }}>
+        Resumes are processed in memory and never stored. Scores are explainable heuristics, not an official ATS score.
+      </footer>
     </>
   );
 }
